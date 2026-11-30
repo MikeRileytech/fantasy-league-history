@@ -205,6 +205,19 @@ four tabs:
   Once a week's Monday night game is final, the app saves that week's
   rankings to `data/processed/power_rankings_<season>.csv` on its own
   (`power_history.py`), so the chart shows even when ESPN can't be reached.
+- **🎲 Rest of Season Simulation** — while a season is on, plays out the
+  rest of the regular season 100,000 times from where it stands
+  (`season_sim.py`). It shows each team's projected final record and total
+  points, and its odds of finishing with the most points, as the #1 seed,
+  with a first-round bye, in the playoffs and in last place. By default the
+  current week counts at ESPN's projections (points so far plus ESPN's
+  projection for every starter still to play); a toggle simulates the rest
+  of the week instead. Later weeks average a league-history scoring model
+  (fit on this league's past seasons) with ESPN's projection for each
+  team's best lineup, so byes and injuries count. Below the odds: what each
+  team needs, every remaining game's win chances, and the games that swing
+  the most. It asks ESPN for fresh data at most every 10 minutes, or when
+  you press Refresh.
 - **🤝 Trade Tool** — while a season is on, every team's roster side by
   side (`trade_grid.py`), the same tool as the Yahoo league's site. Each
   column runs QB, RB, WR, TE, K, D/ST, best first by season points. On a
@@ -262,6 +275,7 @@ espn_history_importer.py   the importer script you run
 trade_grid.py              the Trade Tool's roster grid (HTML)
 power_history.py           the Power Rankings tab's week-by-week rank chart data
 schedule_swap.py           the Schedule Matrix tab's matrix (HTML)
+season_sim.py              the Rest of Season Simulation tab (simulation and page)
 tests/                     unit tests: python -m unittest discover -s tests
 requirements.txt           Python packages this project needs
 .env.example                template for your local .env (safe to commit)
