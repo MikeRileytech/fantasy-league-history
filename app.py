@@ -688,10 +688,15 @@ with tab_sim:
                              "ESPN's projection for each starter still to play). Off: the rest of this week "
                              "is simulated too.",
                     )
-            season_sim.render(
-                run_sim(sim_state, count_current, league_data.data_fingerprint()),
-                live_data.latest_manager_by_team_id(),
-            )
+            # Contained, so a surprise in ESPN's data can't stop the tabs
+            # after this one from loading.
+            try:
+                season_sim.render(
+                    run_sim(sim_state, count_current, league_data.data_fingerprint()),
+                    live_data.latest_manager_by_team_id(),
+                )
+            except Exception as exc:
+                st.error(f"The simulation couldn't run: {exc}")
 
 with tab_trades:
     trade_tool()

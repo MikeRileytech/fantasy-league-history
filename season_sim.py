@@ -548,7 +548,11 @@ def render(result: dict, manager_by_id: dict) -> None:
     if not weeks:
         st.info(f"The {result['season']} regular season is over. These are the final standings.")
     else:
-        when = datetime.fromisoformat(result["fetched_at"]).strftime("%b %-d, %-I:%M %p UTC") if result.get("fetched_at") else ""
+        when = ""
+        if result.get("fetched_at"):
+            # Built by hand: strftime's %-d / %-I don't exist on Windows.
+            dt = datetime.fromisoformat(result["fetched_at"])
+            when = f"{dt:%b} {dt.day}, {dt.hour % 12 or 12}:{dt:%M} {'AM' if dt.hour < 12 else 'PM'} UTC"
         st.caption(
             f"{result['sims']:,} simulations of week{'s' if len(weeks) > 1 else ''} "
             f"{', '.join(map(str, weeks))}. "
