@@ -20,6 +20,7 @@ import live_data
 import power_history
 import power_rankings
 import schedule_swap
+import season_sim
 import setup_wizard
 import trade_draft
 import trade_grid
@@ -38,6 +39,7 @@ try:
     power_rankings = importlib.reload(power_rankings)
     power_history = importlib.reload(power_history)
     schedule_swap = importlib.reload(schedule_swap)
+    season_sim = importlib.reload(season_sim)
     setup_wizard = importlib.reload(setup_wizard)
     trade_grid = importlib.reload(trade_grid)
     trade_draft = importlib.reload(trade_draft)
@@ -437,8 +439,8 @@ st.title("🏈 Fantasy League History")
 seasons = sorted(teams["season"].unique())
 st.caption(f"{seasons[0]}–{seasons[-1]} · {teams['manager'].nunique()} managers")
 
-tab_live, tab_power, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_rules, tab_ask, tab_settings = st.tabs(
-    ["🔴 Live", "⚡ Power Rankings", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", "2026 Proposed Rule Changes", "Ask the League", "Settings"]
+tab_live, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_rules, tab_ask, tab_settings = st.tabs(
+    ["🔴 Live", "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", "2026 Proposed Rule Changes", "Ask the League", "Settings"]
 )
 
 with tab_live:
@@ -626,6 +628,75 @@ with tab_power:
         # Saved snapshots, so the chart shows even when ESPN can't be
         # reached; when it can, the chart ends at the table above.
         power_rank_chart(pr_season, live_rankings)
+
+
+# The Rest of Season Simulation tab (season_sim.py): one ESPN pull, cached,
+# then the simulation, cached separately so flipping the toggle doesn't ask
+# ESPN again.
+@st.cache_data(ttl=600, show_spinner="Pulling the league and ESPN's projections...")
+def load_sim_state(season, refresh_token):
+    league_id, espn_s2, swid = live_data.espn_credentials()
+    league = live_data.fetch_live_league(league_id, season, espn_s2, swid)
+    return season_sim.state_from_league(league)
+
+
+@st.cache_data(ttl=600, show_spinner="Simulating the rest of the season...")
+def run_sim(state, count_current, data_key):
+    """data_key (the data files' fingerprint) re-runs this when a season is
+    re-imported, since the league-history model reads the saved seasons."""
+    history = matchups[(matchups["game_type"] == "regular") & (matchups["season"] < state["season"])]
+    return season_sim.run(state, history[["season", "week", "espn_team_id", "team_score"]],
+                          count_current=count_current)
+
+
+with tab_sim:
+    st.subheader("🎲 Rest of Season Simulation")
+    sim_season = league_data.season_in_progress()
+    sim_league_id, _, _ = live_data.espn_credentials()
+
+    if sim_season is None:
+        st.info("No season is currently in progress.")
+    elif sim_league_id is None:
+        st.warning(
+            "No LEAGUE_ID found. Locally: add it to your .env file. On "
+            "Streamlit Community Cloud: add LEAGUE_ID (and SWID/ESPN_S2 for "
+            "a private league) under the app's Settings > Secrets."
+        )
+    else:
+        if "sim_refresh_token" not in st.session_state:
+            st.session_state.sim_refresh_token = 0
+        sim_left, sim_right = st.columns([1, 3])
+        with sim_left:
+            if st.button("🔄 Refresh simulation"):
+                st.session_state.sim_refresh_token += 1
+
+        try:
+            sim_state = load_sim_state(sim_season, st.session_state.sim_refresh_token)
+        except Exception as exc:
+            sim_state = None
+            st.error(f"Couldn't reach ESPN: {exc}")
+
+        if sim_state:
+            count_current = True
+            if sim_state.get("current"):
+                with sim_right:
+                    count_current = st.toggle(
+                        f"Count week {sim_state['current']['week']} at ESPN's projections",
+                        value=True,
+                        key="sim_count_current",
+                        help="On: every team finishes this week at ESPN's projection (points so far plus "
+                             "ESPN's projection for each starter still to play). Off: the rest of this week "
+                             "is simulated too.",
+                    )
+            # Contained, so a surprise in ESPN's data can't stop the tabs
+            # after this one from loading.
+            try:
+                season_sim.render(
+                    run_sim(sim_state, count_current, league_data.data_fingerprint()),
+                    live_data.latest_manager_by_team_id(),
+                )
+            except Exception as exc:
+                st.error(f"The simulation couldn't run: {exc}")
 
 with tab_trades:
     trade_tool()
