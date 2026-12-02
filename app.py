@@ -677,16 +677,19 @@ with tab_sim:
             st.error(f"Couldn't reach ESPN: {exc}")
 
         if sim_state:
-            count_current = True
-            if sim_state.get("current"):
+            # The current week is simulated from where it stands. Once its
+            # games have started, it can instead count at ESPN's projections.
+            count_current = False
+            sim_current = sim_state.get("current")
+            if sim_current and sim_current.get("started"):
                 with sim_right:
                     count_current = st.toggle(
-                        f"Count week {sim_state['current']['week']} at ESPN's projections",
-                        value=True,
-                        key="sim_count_current",
-                        help="On: every team finishes this week at ESPN's projection (points so far plus "
-                             "ESPN's projection for each starter still to play). Off: the rest of this week "
-                             "is simulated too.",
+                        f"Count week {sim_current['week']} at ESPN's projections",
+                        value=False,
+                        key="sim_count_week",
+                        help="Off: the rest of this week is simulated, with points already scored locked in. "
+                             "On: every team finishes this week at ESPN's projection (points so far plus "
+                             "ESPN's projection for each starter still to play).",
                     )
             # Contained, so a surprise in ESPN's data can't stop the tabs
             # after this one from loading.

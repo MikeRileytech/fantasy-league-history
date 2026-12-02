@@ -124,6 +124,26 @@ class RunTest(unittest.TestCase):
         self.assertNotIn("1", week4[(1, 2)])          # a decided game has no swing
         self.assertTrue(0.0 < week4[(3, 4)]["p_a"] < 1.0)
 
+    def test_unplayed_current_week_is_simulated_not_counted(self):
+        # Week 4 hasn't started: nobody has points, every starter is still to play.
+        cur = {"week": 4, "started": False, "games": [
+            {"week": 4, "a": a, "b": b, "a_now": 0.0, "a_proj": 100.0, "a_pregame": 100.0,
+             "a_left": [{"name": "X", "nfl": "ATL", "proj": 100.0}], "b_now": 0.0, "b_proj": 100.0,
+             "b_pregame": 100.0, "b_left": [{"name": "Y", "nfl": "ATL", "proj": 100.0}]}
+            for a, b in ((1, 2), (3, 4))]}
+        state = league_state(current=cur, remaining_weeks=(5,))
+        # ESPN's best-lineup projection for week 4 is far above the lineups set
+        # right now, so it's easy to tell which one the forecast used.
+        state["espn_proj"] = {"4": {str(t): 200.0 for t in range(1, 5)}}
+        res = season_sim.run(state, history(), sims=5_000)    # the default: simulate
+        self.assertFalse(res["current_counted"])
+        self.assertFalse(res["current_started"])
+        self.assertEqual(res["weeks_left"], [4, 5])
+        t1 = next(t for t in res["teams"] if t["id"] == 1)
+        self.assertEqual((t1["wins"], t1["losses"]), (3, 0))             # no week 4 result counted
+        self.assertTrue(all(t["forecast"]["4"] > 140 for t in res["teams"]))   # best lineup, not the set one
+        self.assertIn(4, res["model"]["espn_weeks"])
+
     def test_clinch_math(self):
         res = season_sim.run(league_state(remaining_weeks=(4,)), history(), sims=2_000)
         ex = res["exact"]
@@ -214,6 +234,7 @@ class StateFromLeagueTest(unittest.TestCase):
         self.assertEqual(len(state["played"]), 4)
         self.assertEqual({(g["week"], g["a"], g["b"]) for g in state["played"]},
                          {(1, 1, 2), (1, 3, 4), (2, 1, 3), (2, 2, 4)})
+        self.assertTrue(state["current"]["started"])     # BUF and CHI have played
         cur = {g["a"]: g for g in state["current"]["games"]}
         self.assertEqual((cur[1]["a_now"], cur[1]["a_proj"]), (50.0, 62.0))
         self.assertEqual([p["name"] for p in cur[1]["a_left"]], ["QB1"])   # ATL kicks off later
@@ -224,9 +245,18 @@ class StateFromLeagueTest(unittest.TestCase):
         self.assertEqual(state["espn_proj"]["4"]["1"], 16.0 + 5.0)
         self.assertEqual(state["byes"], 0)
 
-        res = season_sim.run(state, history(weeks=4, teams=4), sims=2_000)
+        res = season_sim.run(state, history(weeks=4, teams=4), sims=2_000, count_current=True)
         self.assertEqual(res["weeks_left"], [4])
         self.assertEqual(res["model"]["espn_weeks"], [4])
+
+    def test_a_week_before_kickoff_has_not_started(self):
+        later = {"settings": {"proTeams": [
+            {"id": team_id, "proGamesByScoringPeriod": {"3": [{"date": self.later}], "4": [{"date": self.later}]}}
+            for team_id in (1, 2, 3)]}}
+        self.league.espn_request.get_pro_schedule = lambda: later
+        state = season_sim.state_from_league(self.league)
+        self.assertFalse(state["current"]["started"])
+        self.assertTrue(all(g["a_left"] and g["b_left"] for g in state["current"]["games"]))
 
 
 if __name__ == "__main__":

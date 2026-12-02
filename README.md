@@ -209,10 +209,11 @@ four tabs:
   rest of the regular season 100,000 times from where it stands
   (`season_sim.py`). It shows each team's projected final record and total
   points, and its odds of finishing with the most points, as the #1 seed,
-  with a first-round bye, in the playoffs and in last place. By default the
-  current week counts at ESPN's projections (points so far plus ESPN's
-  projection for every starter still to play); a toggle simulates the rest
-  of the week instead. Later weeks average a league-history scoring model
+  with a first-round bye, in the playoffs and in last place. The current
+  week is simulated from where it stands, with points already scored locked
+  in; once its games are under way, a toggle can instead count it at ESPN's
+  projections (points so far plus ESPN's projection for every starter still
+  to play). Later weeks average a league-history scoring model
   (fit on this league's past seasons) with ESPN's projection for each
   team's best lineup, so byes and injuries count. Below the odds: what each
   team needs, every remaining game's win chances, and the games that swing
