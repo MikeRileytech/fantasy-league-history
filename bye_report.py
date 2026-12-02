@@ -29,6 +29,7 @@ tests/test_bye_report.py; render() draws the tab from its output.
 import itertools
 import math
 from datetime import date
+from urllib.parse import quote
 
 import numpy as np
 import pandas as pd
@@ -41,6 +42,11 @@ LABEL = "#7f8884"   # chart text: readable on light and dark backgrounds
 PLAYOFF_TEAMS = 6
 BYES = 2
 Z95 = 1.959964
+
+# The tab's label, and the ?tab= value that opens the app straight to it.
+TAB_LABEL = "📰 The Bye Effect"
+TAB_SLUG = "bye"
+HEADLINE = "The first-round bye nearly triples your shot at the title game. Here’s why."
 
 
 # ---------------------------------------------------------------- statistics
@@ -585,6 +591,28 @@ def num(n: int, start: bool = False) -> str:
     return str(n)
 
 
+# ---------------------------------------------------------------- sharing
+def share_link(app_url: str | None) -> str | None:
+    """The direct link to the story: the app's address plus ?tab=bye.
+
+    app_url is the address the app is running at (APP_URL if set, else
+    Streamlit's st.context.url). Streamlit Community Cloud runs the app
+    inside a frame whose address ends in /~/+/, and any query string or
+    #anchor belongs to the current visit, so both are dropped."""
+    if not app_url:
+        return None
+    base = app_url.split("#")[0].split("?")[0].split("/~/+")[0].rstrip("/")
+    if not base.startswith(("http://", "https://")):
+        return None
+    return f"{base}/?tab={TAB_SLUG}"
+
+
+def whatsapp_link(link: str) -> str:
+    """A link that opens WhatsApp with the headline and the story's link
+    typed into a new message, ready to pick a chat and send."""
+    return "https://wa.me/?text=" + quote(f"{HEADLINE}\n{link}", safe="")
+
+
 # ---------------------------------------------------------------- render
 STYLE = """
 <style>
@@ -605,6 +633,8 @@ STYLE = """
 .ba-nums .n.g{color:#23995a}
 .ba-nums .l{font-size:.9rem;line-height:1.3;opacity:.8;margin-top:.2rem}
 .ba-cap{font-size:.86rem;opacity:.72;line-height:1.4;margin:-.3rem 0 1rem}
+.st-key-bye_share{margin:-.4rem 0 1.1rem}
+.st-key-bye_share [data-testid=stCode]{margin:0}
 .ba-end{font-size:.95rem;opacity:.8;border-top:1px solid rgba(128,128,128,.35);padding-top:.8rem;margin-top:2rem}
 </style>
 """
@@ -773,8 +803,9 @@ def luck_chart(df: pd.DataFrame):
     return (diag + pts + champs + note).properties(height=400)
 
 
-def render(r: dict, today: date | None = None) -> None:
-    """Draw the story from compute()'s output."""
+def render(r: dict, today: date | None = None, app_url: str | None = None) -> None:
+    """Draw the story from compute()'s output. app_url is the app's own
+    address, for the share bar's direct link (left out when unknown)."""
     import streamlit as st
     import altair as alt
 
@@ -791,13 +822,19 @@ def render(r: dict, today: date | None = None) -> None:
     with st.container(key="bye_article"):
         st.markdown(
             f"<div class='ba-kicker'>Playoff analytics</div>"
-            f"<div class='ba-head'>The first-round bye nearly triples your shot at the title game. Here’s why.</div>"
+            f"<div class='ba-head'>{HEADLINE}</div>"
             f"<div class='ba-deck'>{num(h['n_seasons'], True)} seasons of league history say the top two seeds reach the championship "
             f"at {h['rr']:.1f} times the rate of everyone else. The edge isn’t rest or talent. It’s arithmetic, "
             f"and it disappears the moment they get there.</div>"
             f"<div class='ba-byline'><span>By <b>League History Desk</b></span><span>{today:%B} {today.day}, {today.year}</span>"
             f"<span>Data through the {h['last']} season</span></div>",
             unsafe_allow_html=True)
+
+        link = share_link(app_url)
+        if link:
+            with st.container(key="bye_share", horizontal=True, vertical_alignment="center"):
+                st.link_button("Share on WhatsApp", whatsapp_link(link), icon=":material/share:")
+                st.code(link, language=None, width="content")
 
         st.altair_chart(board_chart(df), width="stretch")
         _cap(f"Every playoff team since {h['first']}, by seed. The shaded columns are the bye seeds. "

@@ -137,6 +137,30 @@ class BracketTest(unittest.TestCase):
         self.assertAlmostEqual(champ[0], 1.0)
 
 
+class ShareTest(unittest.TestCase):
+    def test_share_link_points_at_the_story_tab(self):
+        self.assertEqual(bye_report.share_link("https://league.streamlit.app/"), "https://league.streamlit.app/?tab=bye")
+        self.assertEqual(bye_report.share_link("https://league.streamlit.app"), "https://league.streamlit.app/?tab=bye")
+
+    def test_share_link_drops_the_cloud_frame_and_the_current_visit(self):
+        for url in ("https://league.streamlit.app/~/+/", "https://league.streamlit.app/~/+/?tab=bye&x=1",
+                    "https://league.streamlit.app/?embed=true#top"):
+            self.assertEqual(bye_report.share_link(url), "https://league.streamlit.app/?tab=bye", url)
+        self.assertEqual(bye_report.share_link("http://localhost:8501/"), "http://localhost:8501/?tab=bye")
+
+    def test_no_link_without_a_usable_address(self):
+        for url in (None, "", "league.streamlit.app", "javascript:alert(1)"):
+            self.assertIsNone(bye_report.share_link(url), url)
+
+    def test_whatsapp_link_carries_headline_and_link(self):
+        from urllib.parse import parse_qs, urlparse
+        link = "https://league.streamlit.app/?tab=bye"
+        wa = urlparse(bye_report.whatsapp_link(link))
+        self.assertEqual((wa.scheme, wa.netloc, wa.path), ("https", "wa.me", "/"))
+        text = parse_qs(wa.query)["text"][0]
+        self.assertEqual(text, f"{bye_report.HEADLINE}\n{link}")
+
+
 class ComputeTest(unittest.TestCase):
     def setUp(self):
         self.teams, self.matchups, self.raw, self.truth = build_league()
