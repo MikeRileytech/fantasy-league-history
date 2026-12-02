@@ -195,6 +195,18 @@ def _playoff_team_counts() -> dict:
     return counts
 
 
+def playoff_team_counts() -> dict:
+    """Season -> number of playoff teams (ESPN's league setting)."""
+    return _playoff_team_counts()
+
+
+def load_raw_matchups() -> pd.DataFrame:
+    """Every saved matchup row exactly as imported. Unlike load_matchups(),
+    byes (a team listed against itself) and unplayed weeks are kept: a
+    playoff bye week still has a score, which the bye story uses."""
+    return _load_concat("*_matchups.csv")
+
+
 def load_matchups() -> pd.DataFrame:
     """One row per team per week, with manager names and game type attached.
 

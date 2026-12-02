@@ -280,6 +280,7 @@ trade_grid.py              the Trade Tool's roster grid (HTML)
 power_history.py           the Power Rankings tab's week-by-week rank chart data
 schedule_swap.py           the Schedule Matrix tab's matrix (HTML)
 season_sim.py              the Rest of Season Simulation tab (simulation and page)
+bye_report.py              The Bye Effect tab: a feature story on first-round byes (stats and page)
 tests/                     unit tests: python -m unittest discover -s tests
 requirements.txt           Python packages this project needs
 .env.example                template for your local .env (safe to commit)
