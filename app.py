@@ -15,6 +15,7 @@ import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
 
+import bye_report
 import league_data
 import live_data
 import power_history
@@ -35,6 +36,7 @@ import trade_grid
 # crash the whole page.
 try:
     league_data = importlib.reload(league_data)
+    bye_report = importlib.reload(bye_report)
     live_data = importlib.reload(live_data)
     power_rankings = importlib.reload(power_rankings)
     power_history = importlib.reload(power_history)
@@ -439,8 +441,8 @@ st.title("🏈 Fantasy League History")
 seasons = sorted(teams["season"].unique())
 st.caption(f"{seasons[0]}–{seasons[-1]} · {teams['manager'].nunique()} managers")
 
-tab_live, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_rules, tab_ask, tab_settings = st.tabs(
-    ["🔴 Live", "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", "2026 Proposed Rule Changes", "Ask the League", "Settings"]
+tab_live, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_bye, tab_rules, tab_ask, tab_settings = st.tabs(
+    ["🔴 Live", "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", "📰 The Bye Effect", "2026 Proposed Rule Changes", "Ask the League", "Settings"]
 )
 
 with tab_live:
@@ -1311,6 +1313,23 @@ with tab_charts:
         st.altair_chart(cumwins_chart, width='stretch')
     else:
         st.info("Pick at least one manager to see the history charts.")
+
+# The Bye Effect tab (bye_report.py): a feature story on what a first-round
+# bye has been worth, recomputed from the saved seasons. data_key busts the
+# cache when a season is re-imported, so the story's numbers stay current.
+@st.cache_data(show_spinner="Running the numbers on the bye...")
+def load_bye_report(data_key):
+    return bye_report.compute(teams, matchups, league_data.load_raw_matchups(),
+                              league_data.playoff_team_counts(), live_season=league_data.season_in_progress())
+
+
+with tab_bye:
+    # Contained, so a surprise in the data can't stop the tabs after this
+    # one from loading.
+    try:
+        bye_report.render(load_bye_report(league_data.data_fingerprint()))
+    except Exception as exc:
+        st.error(f"The bye story couldn't load: {exc}")
 
 with tab_rules:
     st.subheader("2026 Proposed Rule Changes")
