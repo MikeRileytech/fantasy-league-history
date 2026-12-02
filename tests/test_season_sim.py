@@ -144,6 +144,36 @@ class RunTest(unittest.TestCase):
         self.assertTrue(all(t["forecast"]["4"] > 140 for t in res["teams"]))   # best lineup, not the set one
         self.assertIn(4, res["model"]["espn_weeks"])
 
+    def test_a_picked_winner_always_wins(self):
+        state = league_state(remaining_weeks=(4, 5))
+        base = season_sim.run(state, history(), sims=20_000)
+        picked = season_sim.run(state, history(), sims=20_000, picks=((4, 2, 1, 2),))   # 2 over 1, either order
+        p = {(g["week"], g["a"], g["c"]): g["p_a"] for g in picked["swing"]}
+        p0 = {(g["week"], g["a"], g["c"]): g["p_a"] for g in base["swing"]}
+        self.assertEqual(p[(4, 1, 2)], 0.0)                 # team 1 never beats team 2 now
+        self.assertEqual(picked["picks"], [[4, 1, 2, 2]])
+        # Every other game keeps exactly the draws it had without picks.
+        for game in p0:
+            if game != (4, 1, 2):
+                self.assertEqual(p[game], p0[game], game)
+        odds = {t["id"]: t["odds"] for t in picked["teams"]}
+        self.assertAlmostEqual(sum(o["playoffs"] for o in odds.values()), 2, places=6)
+        base_odds = {t["id"]: t["odds"] for t in base["teams"]}
+        self.assertGreater(odds[2]["first"], base_odds[2]["first"])
+
+    def test_picks_feed_the_clinch_math(self):
+        state = league_state(remaining_weeks=(4,))
+        res = season_sim.run(state, history(), sims=2_000, picks=((4, 1, 2, 2), (4, 3, 4, 4)))
+        ex = res["exact"]
+        # 1 and 2 finish 3-1, 3 and 4 finish 1-3: the top two are set.
+        self.assertTrue(ex["1"]["playoffs"]["clinched"] and ex["2"]["playoffs"]["clinched"])
+        self.assertFalse(ex["3"]["playoffs"]["possible"] or ex["4"]["playoffs"]["possible"])
+
+    def test_picks_for_games_not_left_are_ignored(self):
+        res = season_sim.run(league_state(remaining_weeks=(4,)), history(), sims=1_000,
+                             picks=((2, 1, 3, 3), (4, 1, 2, 9)))   # a finished week, and a team not in the game
+        self.assertEqual(res["picks"], [])
+
     def test_clinch_math(self):
         res = season_sim.run(league_state(remaining_weeks=(4,)), history(), sims=2_000)
         ex = res["exact"]

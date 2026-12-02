@@ -217,8 +217,11 @@ four tabs:
   (fit on this league's past seasons) with ESPN's projection for each
   team's best lineup, so byes and injuries count. Below the odds: what each
   team needs, every remaining game's win chances, and the games that swing
-  the most. It asks ESPN for fresh data at most every 10 minutes, or when
-  you press Refresh.
+  the most. **Pick winners** lets anyone choose the winner of any game left
+  (the rest stay simulated); the whole page updates, and a "What your picks
+  change" table shows every team's odds next to the change from no picks.
+  Picks belong to each viewer's own session. It asks ESPN for fresh data at
+  most every 10 minutes, or when you press Refresh.
 - **🤝 Trade Tool** — while a season is on, every team's roster side by
   side (`trade_grid.py`), the same tool as the Yahoo league's site. Each
   column runs QB, RB, WR, TE, K, D/ST, best first by season points. On a

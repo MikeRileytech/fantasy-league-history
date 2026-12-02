@@ -183,7 +183,6 @@ def state_from_league(league) -> dict:
     reg_weeks, cw = int(s.reg_season_count), int(league.current_week)
     playoff_teams = int(s.playoff_team_count)
     slot_counts = {k: v for k, v in (getattr(s, "position_slot_counts", None) or {}).items() if v}
-    by_id = {t.team_id: t for t in league.teams}
     state = {
         "season": int(league.year), "league_name": s.name, "fetched_at": now.isoformat(timespec="seconds"),
         "reg_weeks": reg_weeks, "current_week": cw, "playoff_teams": playoff_teams,
@@ -287,13 +286,18 @@ def state_from_league(league) -> dict:
 
 # ---------------------------------------------------------------- simulation
 def run(state: dict, history: pd.DataFrame, count_current: bool = False, sims: int = DEFAULT_SIMS,
-        seed: int | None = None, blend: float = ESPN_BLEND) -> dict:
+        seed: int | None = None, blend: float = ESPN_BLEND, picks=None) -> dict:
     """Simulate the rest of the regular season. history: past seasons'
     regular-season games (season, week, espn_team_id, team_score).
 
     The current week is simulated from where it stands (points already
     scored stay; only starters still to play are drawn). count_current=True
-    instead counts it as final at ESPN's live projections."""
+    instead counts it as final at ESPN's live projections.
+
+    picks: chosen winners, as (week, team, team, winner) tuples. In a picked
+    game both teams' scores are drawn again until the pick wins, from a
+    separate random stream, so every unpicked game keeps exactly the draws
+    it gets without picks and any difference comes from the picks alone."""
     ids = sorted(int(t) for t in state["teams"])
     idx = {t: i for i, t in enumerate(ids)}
     n, P, B = len(ids), int(state["playoff_teams"]), int(state["byes"])
@@ -320,6 +324,11 @@ def run(state: dict, history: pd.DataFrame, count_current: bool = False, sims: i
     last_done = int(df["week"].max())
     weeks_left = sorted({w for w, _, _ in games})
     H = len(weeks_left)
+    forced = {}
+    for w, a, c, winner in (picks or ()):
+        key = (int(w), min(int(a), int(c)), max(int(a), int(c)))
+        if key in games and int(winner) in key[1:]:
+            forced[key] = int(winner)
 
     g = df.groupby("espn_team_id")
     result_of = np.sign(df["team_score"] - df["opponent_score"])
@@ -370,8 +379,24 @@ def run(state: dict, history: pd.DataFrame, count_current: bool = False, sims: i
     wins = np.repeat(base_w[None, :], N, axis=0)
     pf = np.repeat(base_pf[None, :], N, axis=0)
     masks, p_game = {}, {}
+    rng_pick = np.random.default_rng((state["season"] if seed is None else seed) + 1)
     for w in weeks_left:
         sc = (mean_w[w] + drift * drift_w[w]) + (sigma * noise_w[w]) * rng.standard_normal((N, n))
+        for (gw, a, c), winner in forced.items():
+            if gw != w:
+                continue
+            iw, il = idx[winner], idx[c if winner == a else a]
+            scale = sigma * noise_w[w]
+            bad = np.nonzero(sc[:, iw] <= sc[:, il])[0]
+            for _ in range(1000):
+                if not len(bad) or not (scale[iw] or scale[il]):
+                    break
+                for i in (iw, il):
+                    sc[bad, i] = mean_w[w][i] + drift[bad, i] * drift_w[w][i] + scale[i] * rng_pick.standard_normal(len(bad))
+                bad = bad[sc[bad, iw] <= sc[bad, il]]
+            # A pick that almost never happens (or a game already decided)
+            # still has to hold: the picked team edges it.
+            sc[bad, iw] = sc[bad, il] + 0.01
         pf += sc
         for gw, a, c in games:
             if gw == w:
@@ -424,7 +449,7 @@ def run(state: dict, history: pd.DataFrame, count_current: bool = False, sims: i
                                                ("first", lambda v: v == 1), ("last", lambda v: v == n))}
         swing.append(row)
 
-    exact = clinch_math(ids, base_w, games, P, B) if len(games) <= EXACT_MAX_GAMES else None
+    exact = clinch_math(ids, base_w, games, P, B, forced) if len(games) <= EXACT_MAX_GAMES else None
     return {
         "season": state["season"], "league_name": state.get("league_name"), "fetched_at": state.get("fetched_at"),
         "current_week": cur["week"] if cur else None, "current_counted": bool(cur and count_current),
@@ -434,16 +459,21 @@ def run(state: dict, history: pd.DataFrame, count_current: bool = False, sims: i
         "tie_rule": state.get("tie_rule"),
         "model": {**cal, "sigma": sigma, "tau": tau, "grand": grand, "blend": blend, "espn_weeks": espn_weeks},
         "teams": teams, "swing": swing, "exact": exact,
+        "picks": [[w, a, c, winner] for (w, a, c), winner in sorted(forced.items())],
     }
 
 
-def clinch_math(ids, base_w, games, P, B) -> dict:
+def clinch_math(ids, base_w, games, P, B, forced=None) -> dict:
     """What's certain on wins alone, over every way the remaining games can
-    go. 'clinched' holds even if every points tiebreaker goes against the
-    team; 'possible' needs them all to go its way."""
+    go (consistent with any picked winners in `forced`). 'clinched' holds
+    even if every points tiebreaker goes against the team; 'possible' needs
+    them all to go its way."""
     idx = {t: i for i, t in enumerate(ids)}
     G, n = len(games), len(ids)
     bits = ((np.arange(2 ** G, dtype=np.int64)[:, None] >> np.arange(G)) & 1).astype(bool)
+    for gi, game in enumerate(games):
+        if forced and game in forced:
+            bits = bits[bits[:, gi] == (forced[game] == game[1])]
     W = np.repeat(np.asarray(base_w, float)[None, :], len(bits), axis=0)
     for gi, (_, a, c) in enumerate(games):
         W[:, idx[a]] += bits[:, gi]
@@ -553,33 +583,115 @@ def _status(result, t) -> str:
     return ""
 
 
-def render(result: dict, manager_by_id: dict) -> None:
-    """Draw the tab from run()'s output."""
+def render_caption(result: dict) -> None:
+    """The line under the tab's title: what's simulated, and when ESPN's
+    data is from."""
+    import streamlit as st
+
+    weeks = result.get("weeks_left") or []
+    if result.get("error"):
+        return
+    if not weeks:
+        st.info(f"The {result['season']} regular season is over. These are the final standings.")
+        return
+    when = ""
+    if result.get("fetched_at"):
+        # Built by hand: strftime's %-d / %-I don't exist on Windows.
+        dt = datetime.fromisoformat(result["fetched_at"])
+        when = f"{dt:%b} {dt.day}, {dt.hour % 12 or 12}:{dt:%M} {'AM' if dt.hour < 12 else 'PM'} UTC"
+    st.caption(
+        f"{result['sims']:,} simulations of week{'s' if len(weeks) > 1 else ''} "
+        f"{', '.join(map(str, weeks))}. "
+        + (_current_week_note(result) + " " if result.get("current_week") in weeks or result["current_counted"] else "")
+        + (f"ESPN data from {when}." if when else ""))
+
+
+def _pick_key(week, a, c) -> str:
+    return f"sim_pick_{week}_{a}_{c}"
+
+
+def pick_controls(result: dict, manager_by_id: dict) -> tuple:
+    """The 'pick winners' panel: one control per game still to be decided,
+    with each team's chance from the simulation without picks. Returns the
+    picks as (week, team, team, winner) tuples."""
+    import streamlit as st
+
+    games = [g for g in result.get("swing", []) if 0 < g["p_a"] < 1]
+    if not games:
+        return ()
+    who = {t["id"]: manager_by_id.get(t["id"]) or t["name"] for t in result["teams"]}
+    keys = [_pick_key(g["week"], g["a"], g["c"]) for g in games]
+    picked = sum(st.session_state.get(k) is not None for k in keys)
+
+    def clear():
+        for k in keys:
+            st.session_state[k] = None
+
+    # The label and starting state never change, so the panel stays open
+    # while someone picks and un-picks (a new label would close it).
+    with st.expander("🔮 Pick winners: see how different results change the odds", expanded=False):
+        st.caption("Pick the winner of any game left and the rest stay simulated. Everything below updates to "
+                   "match, with a table of what your picks change. Click a pick again to undo it.")
+        st.button(f"Clear all picks ({picked})" if picked else "Clear all picks", on_click=clear,
+                  disabled=not picked, key="sim_pick_clear")
+        for w in sorted({g["week"] for g in games}):
+            st.markdown(f"**Week {w}**")
+            cols = st.columns(2)
+            for i, g in enumerate(gw for gw in games if gw["week"] == w):
+                with cols[i % 2]:
+                    st.segmented_control(
+                        f"Week {w}: {who[g['a']]} vs {who[g['c']]}", options=[g["a"], g["c"]],
+                        format_func=lambda t, g=g: f"{who[t]} · {pct_text(g['p_a'] if t == g['a'] else 1 - g['p_a'])}",
+                        key=_pick_key(g["week"], g["a"], g["c"]), label_visibility="collapsed")
+    return tuple((g["week"], g["a"], g["c"], int(st.session_state[k]))
+                 for g, k in zip(games, keys) if st.session_state.get(k) is not None)
+
+
+def render(result: dict, manager_by_id: dict, baseline: dict | None = None, show_caption: bool = True) -> None:
+    """Draw the tab from run()'s output. With picks, `baseline` is the
+    simulation without them, for the 'What your picks change' table."""
     import streamlit as st
 
     if result.get("error"):
         st.info(result["error"])
         return
     teams = result["teams"]
-    by_id = {t["id"]: t for t in teams}
     who = {t["id"]: manager_by_id.get(t["id"]) or t["name"] for t in teams}
     cats = [c for c in CATEGORIES if c != "bye" or result["byes"]]
     standing = sorted(teams, key=lambda t: (-t["wins"], -t["pf"]))
     weeks = result["weeks_left"]
+    picks = {(w, a, c): winner for w, a, c, winner in result.get("picks", [])}
+    if show_caption:
+        render_caption(result)
 
-    if not weeks:
-        st.info(f"The {result['season']} regular season is over. These are the final standings.")
-    else:
-        when = ""
-        if result.get("fetched_at"):
-            # Built by hand: strftime's %-d / %-I don't exist on Windows.
-            dt = datetime.fromisoformat(result["fetched_at"])
-            when = f"{dt:%b} {dt.day}, {dt.hour % 12 or 12}:{dt:%M} {'AM' if dt.hour < 12 else 'PM'} UTC"
-        st.caption(
-            f"{result['sims']:,} simulations of week{'s' if len(weeks) > 1 else ''} "
-            f"{', '.join(map(str, weeks))}. "
-            + (_current_week_note(result) + " " if result.get("current_week") in weeks or result["current_counted"] else "")
-            + (f"ESPN data from {when}." if when else ""))
+    # What the picks change, against the simulation without them.
+    if picks and baseline and not baseline.get("error"):
+        st.markdown("#### What your picks change")
+        st.caption("Your picks: " + "; ".join(
+            f"week {w}, {who[winner]} over {who[c if winner == a else a]}" for (w, a, c), winner in sorted(picks.items()))
+            + ". Each chance is shown with the change from no picks, in percentage points.")
+        base = {t["id"]: t for t in baseline["teams"]}
+        rows, values = [], []
+        for t in standing:
+            b = base[t["id"]]
+            w = int(round(t["exp_wins"]))
+            row = {"Manager": who[t["id"]], "Team": t["name"],
+                   "Projected record": _record(w, t["wins"] + t["losses"] + t["ties"] + t["games_left"] - w - t["ties"], t["ties"])}
+            vals = {}
+            for c in cats:
+                new, old = t["odds"][c], b["odds"][c]
+                if not _possible(result, t["id"], c):
+                    row[CAT_LABEL[c]], vals[CAT_LABEL[c]] = "—", float("nan")
+                    continue
+                change = int(round((new - old) * 100))
+                row[CAT_LABEL[c]] = pct_text(new) + (f" ({change:+d})" if change else "")
+                vals[CAT_LABEL[c]] = new
+            rows.append(row)
+            values.append(vals)
+        df, num = pd.DataFrame(rows), pd.DataFrame(values)
+        odds_cols = [CAT_LABEL[c] for c in cats]
+        st.dataframe(df.style.apply(lambda col: [heat_css(v) for v in num[col.name]], subset=odds_cols),
+                     hide_index=True, width="stretch", height=_height(df))
 
     # The current week at ESPN's projections.
     if result["current_counted"] and result["current_games"]:
@@ -692,7 +804,9 @@ def render(result: dict, manager_by_id: dict) -> None:
     for t in standing:
         row = {"Manager": who[t["id"]], "Team": t["name"]}
         for w, opp, p in sorted(games.get(t["id"], [])):
-            row[f"Week {w}"] = f"vs {who[opp]} · {pct_text(p)}"
+            winner = picks.get((w, min(t["id"], opp), max(t["id"], opp)))
+            row[f"Week {w}"] = (f"vs {who[opp]} · {pct_text(p)}" if winner is None else
+                                f"vs {who[opp]} · {'win' if winner == t['id'] else 'loss'} (picked)")
         row["Forecast"] = " / ".join(f"{t['forecast'][str(w)]:.1f}" for w in weeks)
         missing = [f"Wk {w}: " + ", ".join(result["unavailable"][str(w)][str(t["id"])])
                    for w in weeks if result["unavailable"].get(str(w), {}).get(str(t["id"]))]

@@ -641,12 +641,13 @@ def load_sim_state(season, refresh_token):
 
 
 @st.cache_data(ttl=600, show_spinner="Simulating the rest of the season...")
-def run_sim(state, count_current, data_key):
+def run_sim(state, count_current, data_key, picks=()):
     """data_key (the data files' fingerprint) re-runs this when a season is
-    re-imported, since the league-history model reads the saved seasons."""
+    re-imported, since the league-history model reads the saved seasons.
+    picks: winners chosen in the tab's 'Pick winners' panel."""
     history = matchups[(matchups["game_type"] == "regular") & (matchups["season"] < state["season"])]
     return season_sim.run(state, history[["season", "week", "espn_team_id", "team_score"]],
-                          count_current=count_current)
+                          count_current=count_current, picks=picks)
 
 
 with tab_sim:
@@ -694,10 +695,16 @@ with tab_sim:
             # Contained, so a surprise in ESPN's data can't stop the tabs
             # after this one from loading.
             try:
-                season_sim.render(
-                    run_sim(sim_state, count_current, league_data.data_fingerprint()),
-                    live_data.latest_manager_by_team_id(),
-                )
+                sim_managers = live_data.latest_manager_by_team_id()
+                sim_key = league_data.data_fingerprint()
+                sim_base = run_sim(sim_state, count_current, sim_key)
+                season_sim.render_caption(sim_base)
+                # Picked winners (if any) re-run the simulation; the run
+                # without picks stays as the baseline for comparison.
+                sim_picks = season_sim.pick_controls(sim_base, sim_managers)
+                sim_result = run_sim(sim_state, count_current, sim_key, sim_picks) if sim_picks else sim_base
+                season_sim.render(sim_result, sim_managers, baseline=sim_base if sim_picks else None,
+                                  show_caption=False)
             except Exception as exc:
                 st.error(f"The simulation couldn't run: {exc}")
 
