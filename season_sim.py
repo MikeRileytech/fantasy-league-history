@@ -253,7 +253,9 @@ def state_from_league(league) -> dict:
         sa, sb = side(a.team_id), side(b.team_id)
         games.append({"week": cw, "a": a.team_id, "b": b.team_id,
                       **{f"a_{k}": v for k, v in sa.items()}, **{f"b_{k}": v for k, v in sb.items()}})
-    state["current"] = {"week": cw, "games": games}
+    # Whether any of this week's games has kicked off yet.
+    started = any(p["state"] in ("live", "final") for lineup in starters.values() for p in lineup)
+    state["current"] = {"week": cw, "games": games, "started": started}
 
     # Later weeks: the schedule, and ESPN's best-lineup projections.
     for w in range(cw + 1, reg_weeks + 1):
@@ -284,10 +286,14 @@ def state_from_league(league) -> dict:
 
 
 # ---------------------------------------------------------------- simulation
-def run(state: dict, history: pd.DataFrame, count_current: bool = True, sims: int = DEFAULT_SIMS,
+def run(state: dict, history: pd.DataFrame, count_current: bool = False, sims: int = DEFAULT_SIMS,
         seed: int | None = None, blend: float = ESPN_BLEND) -> dict:
     """Simulate the rest of the regular season. history: past seasons'
-    regular-season games (season, week, espn_team_id, team_score)."""
+    regular-season games (season, week, espn_team_id, team_score).
+
+    The current week is simulated from where it stands (points already
+    scored stay; only starters still to play are drawn). count_current=True
+    instead counts it as final at ESPN's live projections."""
     ids = sorted(int(t) for t in state["teams"])
     idx = {t: i for i, t in enumerate(ids)}
     n, P, B = len(ids), int(state["playoff_teams"]), int(state["byes"])
@@ -347,6 +353,11 @@ def run(state: dict, history: pd.DataFrame, count_current: bool = True, sims: in
     if partial:
         w0 = cur["week"]
         for t, (now_pts, left, share) in partial.items():
+            if share >= 0.999 and w0 in espn_weeks:
+                # None of its starters has played: forecast it like any later
+                # week, from ESPN's best lineup rather than whatever lineup
+                # is set right now (which can still hold bye-week players).
+                continue
             k = idx[t]
             mean_w[w0][k] = now_pts + (1 - blend) * mu_model[k] * share + blend * left
             noise_w[w0][k] = np.sqrt(share)
@@ -417,6 +428,7 @@ def run(state: dict, history: pd.DataFrame, count_current: bool = True, sims: in
     return {
         "season": state["season"], "league_name": state.get("league_name"), "fetched_at": state.get("fetched_at"),
         "current_week": cur["week"] if cur else None, "current_counted": bool(cur and count_current),
+        "current_started": bool(cur.get("started", True)) if cur else None,
         "current_games": cur["games"] if cur else [], "unavailable": state.get("unavailable", {}),
         "last_done": last_done, "weeks_left": weeks_left, "sims": N, "playoff_teams": P, "byes": B,
         "tie_rule": state.get("tie_rule"),
@@ -509,6 +521,16 @@ def _record(w, l, t=0) -> str:
     return f"{w}-{int(l)}" + (f"-{int(t)}" if t else "")
 
 
+def _current_week_note(result) -> str:
+    w = result["current_week"]
+    if result["current_counted"]:
+        return (f"Week {w} counts as final at ESPN's projections: actual points so far plus ESPN's projection "
+                "for each starter still to play.")
+    if not result.get("current_started", True):
+        return f"Week {w} hasn't started, so it's simulated like the weeks after it."
+    return f"Week {w} is under way: points already scored count, and the rest of it is simulated."
+
+
 def _possible(result, t, cat) -> bool:
     ex = result.get("exact")
     return True if cat == "points" or not ex else ex[str(t)][cat]["possible"]
@@ -556,7 +578,7 @@ def render(result: dict, manager_by_id: dict) -> None:
         st.caption(
             f"{result['sims']:,} simulations of week{'s' if len(weeks) > 1 else ''} "
             f"{', '.join(map(str, weeks))}. "
-            + (f"Week {result['current_week']} counts at ESPN's projections. " if result["current_counted"] else "")
+            + (_current_week_note(result) + " " if result.get("current_week") in weeks or result["current_counted"] else "")
             + (f"ESPN data from {when}." if when else ""))
 
     # The current week at ESPN's projections.
@@ -710,10 +732,8 @@ def render(result: dict, manager_by_id: dict) -> None:
         espn_weeks = ", ".join(map(str, m["espn_weeks"])) or "none"
         st.markdown("\n".join([
             f"- The rest of the regular season is played out {result['sims']:,} times.",
-            (f"- Week {result['current_week']} counts as final at ESPN's projections: actual points so far plus "
-             "ESPN's projection for each starter still to play." if result["current_counted"] else
-             (f"- Week {result['current_week']} is simulated from where it stands: points already scored count, "
-              "and only the starters still to play are drawn." if result["current_week"] in weeks else "")),
+            (f"- {_current_week_note(result)}" if result.get("current_week") in weeks or result["current_counted"]
+             else ""),
             f"- Each team's expected score in a week is the average of two forecasts. One is the league-history "
             f"model: the league average plus {int(m['b_avg'] * 100 + 0.5)}% of the team's season-long edge and "
             f"{int(m['b_last3'] * 100 + 0.5)}% of its edge over the last three weeks, the mix that best predicted "
