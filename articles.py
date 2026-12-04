@@ -138,10 +138,14 @@ def render(st, key: str, app_url: str | None = None) -> None:
         st.info("This article isn't available right now.")
         return
     link = app_link(app_url, key)
-    left, right = st.columns([1, 3], vertical_alignment="center")
-    with left:
+    share, mode, note = st.columns([1.3, 1, 3], vertical_alignment="center")
+    with share:
         st.link_button("Share on WhatsApp", whatsapp_link(f"{article['title']}\n{link}"),
                        icon=":material/share:", type="primary")
-    with right:
+    with mode:
+        # Flips the article only; it starts out matching the app's theme.
+        # Streamlit's own theme (Settings in the app menu) stays as it is.
+        dark = st.toggle("Dark mode", value=_theme(st) == "dark", key=f"{key}_dark_mode")
+    with note:
         st.caption(f"Link to this page: {link}")
-    st.html(scoped_article(path.read_text(encoding="utf-8"), _theme(st)))
+    st.html(scoped_article(path.read_text(encoding="utf-8"), "dark" if dark else "light"))

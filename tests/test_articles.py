@@ -1,5 +1,6 @@
 import re
 import unittest
+from types import SimpleNamespace
 from urllib.parse import parse_qs, unquote, urlsplit
 
 import articles
@@ -92,6 +93,56 @@ class ShareTests(unittest.TestCase):
         self.assertIsNone(articles.tab_for("nope"))
         self.assertIsNone(articles.tab_for(None))
 
+
+
+class FakeSt:
+    """Just enough of streamlit for articles.render()."""
+
+    class _Col:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+    def __init__(self, app_theme, toggle_to=None):
+        self.context = SimpleNamespace(theme=SimpleNamespace(type=app_theme))
+        self.toggle_to = toggle_to
+        self.toggles, self.html_bodies = [], []
+
+    def columns(self, spec, **kw):
+        return [self._Col() for _ in spec]
+
+    def link_button(self, *a, **kw):
+        pass
+
+    def caption(self, *a, **kw):
+        pass
+
+    def info(self, *a, **kw):
+        pass
+
+    def toggle(self, label, value=False, key=None):
+        self.toggles.append((label, value, key))
+        return value if self.toggle_to is None else self.toggle_to
+
+    def html(self, body):
+        self.html_bodies.append(body)
+
+
+class ThemeToggleTests(unittest.TestCase):
+    def test_toggle_starts_on_the_app_theme(self):
+        for app_theme, expected in (("dark", True), ("light", False), (None, False)):
+            st = FakeSt(app_theme)
+            articles.render(st, "deadline", app_url="https://x.streamlit.app/")
+            self.assertEqual(st.toggles[0][1], expected)
+            self.assertEqual(st.toggles[0][2], "deadline_dark_mode")
+
+    def test_toggle_sets_the_article_theme(self):
+        for flipped, theme in ((True, "dark"), (False, "light")):
+            st = FakeSt("light", toggle_to=flipped)
+            articles.render(st, "deadline", app_url="https://x.streamlit.app/")
+            self.assertIn(f'<div class="drc" data-theme="{theme}">', st.html_bodies[0])
 
 
 if __name__ == "__main__":
