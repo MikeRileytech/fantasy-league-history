@@ -1,0 +1,101 @@
+import re
+import unittest
+from urllib.parse import parse_qs, unquote, urlsplit
+
+import articles
+
+
+class ScopeCssTests(unittest.TestCase):
+    def test_every_rule_is_inside_the_wrapper(self):
+        css = """/* plan */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000)}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0}
+h1,.dek{font-size:40px}
+@media(max-width:600px){.a b{display:none}table{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.s{animation:t 1s}@keyframes t{from{opacity:0}to{opacity:1}}}"""
+        out = articles.scope_css(css)
+        self.assertIn(".drc{color-scheme:light dark;", out)
+        self.assertIn(".drc[data-theme=dark]{color-scheme:dark}", out)
+        self.assertIn(".drc,.drc *{box-sizing:border-box}", out)
+        self.assertIn(".drc{margin:0}", out)
+        self.assertIn(".drc h1,.drc .dek{font-size:40px}", out)
+        self.assertIn("@media(max-width:600px){.drc .a b{display:none}\n.drc table{font-size:13px}}", out)
+        # Keyframe steps are not selectors and stay as written.
+        self.assertIn("@keyframes t{from{opacity:0}to{opacity:1}}", out)
+        self.assertNotIn("plan", out)
+
+    def test_selectors_that_only_start_like_root_names_are_scoped_normally(self):
+        self.assertEqual(articles._scope_selector(".body-text"), ".drc .body-text")
+        self.assertEqual(articles._scope_selector("bodyish"), ".drc bodyish")
+
+
+class ScopedArticleTests(unittest.TestCase):
+    PAGE = """<!DOCTYPE html><html><head>
+<link href="https://fonts.googleapis.com/css2?family=A&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}.x{color:red}</style></head>
+<body><nav><a href="#t1">One</a></nav><section id="t1" aria-labelledby="h1"><h2 id="h1">Hi</h2></section></body></html>"""
+
+    def test_body_ids_and_links_are_prefixed(self):
+        out = articles.scoped_article(self.PAGE, "dark")
+        self.assertNotIn("<body", out)
+        self.assertNotIn("<head", out)
+        self.assertIn('<div class="drc" data-theme="dark">', out)
+        self.assertIn('href="#drc-t1"', out)
+        self.assertIn('id="drc-t1"', out)
+        self.assertIn('aria-labelledby="drc-h1"', out)
+        self.assertIn('@import url("https://fonts.googleapis.com/css2?family=A&display=swap");', out)
+        self.assertIn(".drc .x{color:red}", out)
+
+    def test_unknown_theme_is_left_to_the_viewer(self):
+        self.assertIn('<div class="drc">', articles.scoped_article(self.PAGE, ""))
+
+    def test_real_article_scopes_cleanly(self):
+        for article in articles.ARTICLES.values():
+            page = (articles.ARTICLE_DIR / article["file"]).read_text(encoding="utf-8")
+            out = articles.scoped_article(page, "light")
+            css = out.split("</style>")[0]
+            for line in css.splitlines()[1:]:
+                if line and not line.startswith(("@import", "@media", "@keyframes")):
+                    self.assertTrue(line.startswith(".drc"), line)
+            # Every in-page link still has a target.
+            ids = set(re.findall(r'id="([^"]+)"', out))
+            for target in re.findall(r'href="#([^"]+)"', out):
+                self.assertIn(target, ids)
+
+
+class ShareTests(unittest.TestCase):
+    def test_app_link_replaces_query_and_fragment(self):
+        self.assertEqual(articles.app_link("https://x.streamlit.app/?tab=live#top", "deadline"),
+                         "https://x.streamlit.app/?tab=deadline")
+        self.assertEqual(articles.app_link("https://x.streamlit.app", "deadline"),
+                         "https://x.streamlit.app/?tab=deadline")
+
+    def test_whatsapp_link_carries_the_whole_message(self):
+        link = articles.whatsapp_link("Grades & more\nhttps://x.app/?tab=deadline")
+        self.assertTrue(link.startswith("https://wa.me/?text="))
+        self.assertEqual(parse_qs(urlsplit(link).query)["text"][0], "Grades & more\nhttps://x.app/?tab=deadline")
+        self.assertNotIn(" ", link)
+
+    def test_tab_for(self):
+        self.assertEqual(articles.tab_for("deadline"), articles.ARTICLES["deadline"]["tab"])
+        self.assertIsNone(articles.tab_for("nope"))
+        self.assertIsNone(articles.tab_for(None))
+
+    def test_local_addresses_share_the_deployed_app(self):
+        class Ctx:
+            def __init__(self, url):
+                self.url = url
+
+        class St:
+            def __init__(self, url):
+                self.context = Ctx(url)
+
+        self.assertEqual(articles._app_url(St("http://localhost:8501/?tab=deadline")), articles.DEPLOYED_URL)
+        self.assertEqual(articles._app_url(St(None)), articles.DEPLOYED_URL)
+        self.assertEqual(articles._app_url(St("https://league.example.com/")), "https://league.example.com/")
+
+
+if __name__ == "__main__":
+    unittest.main()

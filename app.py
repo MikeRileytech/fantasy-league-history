@@ -15,6 +15,7 @@ import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
 
+import articles
 import league_data
 import live_data
 import power_history
@@ -34,6 +35,7 @@ import trade_grid
 # serve one request with the previous (self-heals on the next rerun) than
 # crash the whole page.
 try:
+    articles = importlib.reload(articles)
     league_data = importlib.reload(league_data)
     live_data = importlib.reload(live_data)
     power_rankings = importlib.reload(power_rankings)
@@ -439,8 +441,10 @@ st.title("🏈 Fantasy League History")
 seasons = sorted(teams["season"].unique())
 st.caption(f"{seasons[0]}–{seasons[-1]} · {teams['manager'].nunique()} managers")
 
-tab_live, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_rules, tab_ask, tab_settings = st.tabs(
-    ["🔴 Live", "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", "2026 Proposed Rule Changes", "Ask the League", "Settings"]
+# ?tab=deadline (the article's share link) opens on that article's tab.
+tab_live, tab_news, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_rules, tab_ask, tab_settings = st.tabs(
+    ["🔴 Live", articles.ARTICLES["deadline"]["tab"], "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", "2026 Proposed Rule Changes", "Ask the League", "Settings"],
+    default=articles.tab_for(st.query_params.get("tab")),
 )
 
 with tab_live:
@@ -550,6 +554,9 @@ with tab_live:
                     "points_against": st.column_config.NumberColumn("PA", format="%.1f"),
                 },
             )
+
+with tab_news:
+    articles.render(st, "deadline")
 
 with tab_power:
     st.subheader("⚡ Power Rankings")
