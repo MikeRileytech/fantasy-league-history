@@ -15,6 +15,7 @@ import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
 
+import articles
 import bye_report
 import league_data
 import live_data
@@ -35,6 +36,7 @@ import trade_grid
 # serve one request with the previous (self-heals on the next rerun) than
 # crash the whole page.
 try:
+    articles = importlib.reload(articles)
     league_data = importlib.reload(league_data)
     bye_report = importlib.reload(bye_report)
     live_data = importlib.reload(live_data)
@@ -442,11 +444,26 @@ seasons = sorted(teams["season"].unique())
 st.caption(f"{seasons[0]}–{seasons[-1]} · {teams['manager'].nunique()} managers")
 
 # A link can open the app on a particular tab: ?tab=bye opens The Bye
-# Effect (the link its share bar hands out). Anything else opens Live.
-TAB_LINKS = {bye_report.TAB_SLUG: bye_report.TAB_LABEL}
+# Effect and ?tab=deadline the Deadline Grades article (the links their
+# share bars hand out). Anything else opens Live.
+TAB_LINKS = {bye_report.TAB_SLUG: bye_report.TAB_LABEL,
+             **{slug: a["tab"] for slug, a in articles.ARTICLES.items()}}
 
-tab_live, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_bye, tab_rules, tab_ask, tab_settings = st.tabs(
-    ["🔴 Live", "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", bye_report.TAB_LABEL, "2026 Proposed Rule Changes", "Ask the League", "Settings"],
+
+def public_app_url():
+    """The app's address for share links. APP_URL (in .env or the app's
+    secrets) wins; otherwise it's read from the browser's request."""
+    app_url = os.getenv("APP_URL")
+    if not app_url:
+        try:
+            app_url = st.secrets.get("APP_URL")
+        except Exception:
+            app_url = None
+    return app_url or st.context.url
+
+
+tab_live, tab_news, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_bye, tab_rules, tab_ask, tab_settings = st.tabs(
+    ["🔴 Live", articles.ARTICLES["deadline"]["tab"], "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", bye_report.TAB_LABEL, "2026 Proposed Rule Changes", "Ask the League", "Settings"],
     default=TAB_LINKS.get(st.query_params.get("tab", "")),
 )
 
@@ -557,6 +574,14 @@ with tab_live:
                     "points_against": st.column_config.NumberColumn("PA", format="%.1f"),
                 },
             )
+
+with tab_news:
+    # Contained, so a surprise in the article can't stop the tabs after
+    # this one from loading.
+    try:
+        articles.render(st, "deadline", app_url=public_app_url())
+    except Exception as exc:
+        st.error(f"The deadline article couldn't load: {exc}")
 
 with tab_power:
     st.subheader("⚡ Power Rankings")
@@ -1332,17 +1357,8 @@ with tab_bye:
     # Contained, so a surprise in the data can't stop the tabs after this
     # one from loading.
     try:
-        # The share bar's link needs the app's public address. APP_URL
-        # (in .env or the app's secrets) wins; otherwise it's read from
-        # the browser's request.
-        app_url = os.getenv("APP_URL")
-        if not app_url:
-            try:
-                app_url = st.secrets.get("APP_URL")
-            except Exception:
-                app_url = None
         bye_report.render(load_bye_report(league_data.data_fingerprint()),
-                          app_url=app_url or st.context.url)
+                          app_url=public_app_url())
     except Exception as exc:
         st.error(f"The bye story couldn't load: {exc}")
 
