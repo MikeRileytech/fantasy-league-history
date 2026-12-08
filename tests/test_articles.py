@@ -54,16 +54,32 @@ class ScopedArticleTests(unittest.TestCase):
 
     def test_real_article_scopes_cleanly(self):
         for article in articles.ARTICLES.values():
+            scope = article.get("scope", articles.SCOPE)
             page = (articles.ARTICLE_DIR / article["file"]).read_text(encoding="utf-8")
-            out = articles.scoped_article(page, "light")
+            out = articles.scoped_article(page, "light", scope)
+            self.assertIn(f'<div class="{scope}" data-theme="light">', out)
             css = out.split("</style>")[0]
             for line in css.splitlines()[1:]:
                 if line and not line.startswith(("@import", "@media", "@keyframes")):
-                    self.assertTrue(line.startswith(".drc"), line)
+                    self.assertTrue(line.startswith(f".{scope}"), line)
             # Every in-page link still has a target.
             ids = set(re.findall(r'id="([^"]+)"', out))
             for target in re.findall(r'href="#([^"]+)"', out):
                 self.assertIn(target, ids)
+
+    def test_each_article_has_its_own_scope(self):
+        # Every tab's article is on the page at once, so two articles
+        # sharing a scope would restyle each other and share ids.
+        scopes = [a.get("scope", articles.SCOPE) for a in articles.ARTICLES.values()]
+        self.assertEqual(len(scopes), len(set(scopes)))
+
+    def test_scope_argument_replaces_the_default(self):
+        out = articles.scoped_article(self.PAGE, "dark", "wk14")
+        self.assertIn('<div class="wk14" data-theme="dark">', out)
+        self.assertIn(".wk14 .x{color:red}", out)
+        self.assertIn('href="#wk14-t1"', out)
+        self.assertIn('id="wk14-t1"', out)
+        self.assertNotIn("drc", out)
 
 
 class ShareTests(unittest.TestCase):
