@@ -195,6 +195,13 @@ four tabs:
 - **Head-to-Head** — every manager's all-time record vs. every other manager
 - **Draft History** — all draft picks, filterable by season, searchable by
   player or manager
+- **🏁 Week 14** — every finish each team can still reach going into the
+  2026 regular season's last week, and what it takes: every seed's chance
+  if the team wins and if it loses, the points margins that break record
+  ties, and the races for No. 1, the byes, the last playoff spots, last
+  place and most points. Like Deadline Grades, it's a finished page in
+  `articles/` (`articles.py` shows it), with a WhatsApp share link
+  (`?tab=week14`).
 - **⚡ Power Rankings** — while a season is on, every team's power score,
   live from ESPN (`power_rankings.py`). Players who can't play (ruled out,
   on IR or suspended) don't count toward it. Under the table, **Rank by week**
