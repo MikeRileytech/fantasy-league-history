@@ -104919,7 +104919,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Smith-Njigba",
-                  "lastNewsDate": 1796000698000,
+                  "lastNewsDate": 1796704756000,
                   "lastVideoDate": 1794784148000,
                   "proTeamId": 26,
                   "rankings": {
@@ -133118,7 +133118,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Smith-Njigba",
-                  "lastNewsDate": 1796000698000,
+                  "lastNewsDate": 1796704756000,
                   "lastVideoDate": 1794784148000,
                   "proTeamId": 26,
                   "rankings": {
@@ -143426,7 +143426,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Charbonnet",
-                  "lastNewsDate": 1796002886000,
+                  "lastNewsDate": 1796705646000,
                   "lastVideoDate": 1795624308000,
                   "proTeamId": 26,
                   "rankings": {
@@ -154597,7 +154597,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Charbonnet",
-                  "lastNewsDate": 1796002886000,
+                  "lastNewsDate": 1796705646000,
                   "lastVideoDate": 1795624308000,
                   "proTeamId": 26,
                   "rankings": {
@@ -198951,7 +198951,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Prescott",
-                  "lastNewsDate": 1795745109000,
+                  "lastNewsDate": 1796706366000,
                   "lastVideoDate": 1795389465000,
                   "proTeamId": 6,
                   "rankings": {
@@ -222400,7 +222400,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Prescott",
-                  "lastNewsDate": 1795745109000,
+                  "lastNewsDate": 1796706366000,
                   "lastVideoDate": 1795389465000,
                   "proTeamId": 6,
                   "rankings": {
@@ -235058,7 +235058,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Lamb",
-                  "lastNewsDate": 1795745765000,
+                  "lastNewsDate": 1796705218000,
                   "lastVideoDate": 1795373818000,
                   "proTeamId": 6,
                   "rankings": {
@@ -255311,7 +255311,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Lamb",
-                  "lastNewsDate": 1795745765000,
+                  "lastNewsDate": 1796705218000,
                   "lastVideoDate": 1795373818000,
                   "proTeamId": 6,
                   "rankings": {
@@ -259820,7 +259820,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Pickens",
-                  "lastNewsDate": 1795746027000,
+                  "lastNewsDate": 1796706955000,
                   "lastVideoDate": 1795375382000,
                   "proTeamId": 6,
                   "rankings": {
@@ -280451,7 +280451,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Pickens",
-                  "lastNewsDate": 1795746027000,
+                  "lastNewsDate": 1796706955000,
                   "lastVideoDate": 1795375382000,
                   "proTeamId": 6,
                   "rankings": {
@@ -290287,10 +290287,10 @@
         },
         "gamesPlayed": 0,
         "pointsByScoringPeriod": {
-          "13": 116.86
+          "13": 114.86
         },
         "rosterForCurrentScoringPeriod": {
-          "appliedStatTotal": 116.86,
+          "appliedStatTotal": 114.86,
           "entries": [
             {
               "acquisitionDate": null,
@@ -303402,7 +303402,7 @@
               "pendingTransactionIds": null,
               "playerId": -16022,
               "playerPoolEntry": {
-                "appliedStatTotal": 8.0,
+                "appliedStatTotal": 6.0,
                 "id": -16022,
                 "keeperValue": 0,
                 "keeperValueFuture": 0,
@@ -309446,7 +309446,7 @@
           ]
         },
         "rosterForMatchupPeriod": {
-          "appliedStatTotal": 116.86,
+          "appliedStatTotal": 114.86,
           "entries": [
             {
               "acquisitionDate": null,
@@ -311745,7 +311745,7 @@
               "pendingTransactionIds": null,
               "playerId": -16022,
               "playerPoolEntry": {
-                "appliedStatTotal": 8.0,
+                "appliedStatTotal": 6.0,
                 "id": -16022,
                 "keeperValue": 0,
                 "keeperValueFuture": 0,
@@ -321012,7 +321012,7 @@
         "teamId": 5,
         "totalPoints": 0.0,
         "totalProjectedPoints": 116.61674296,
-        "totalProjectedPointsLive": 116.86
+        "totalProjectedPointsLive": 114.86
       },
       "home": {
         "cumulativeScore": {
@@ -334324,7 +334324,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Williams",
-                  "lastNewsDate": 1795745582000,
+                  "lastNewsDate": 1796705871000,
                   "lastVideoDate": 1796227568000,
                   "proTeamId": 6,
                   "rankings": {
@@ -338920,7 +338920,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Wilson",
-                  "lastNewsDate": 1796657794000,
+                  "lastNewsDate": 1796707739000,
                   "lastVideoDate": 1791152237000,
                   "proTeamId": 26,
                   "rankings": {
@@ -346649,7 +346649,7 @@
                   "injured": false,
                   "injuryStatus": "ACTIVE",
                   "lastName": "Williams",
-                  "lastNewsDate": 1795745582000,
+                  "lastNewsDate": 1796705871000,
                   "lastVideoDate": 1796227568000,
                   "proTeamId": 6,
                   "rankings": {
@@ -416699,7 +416699,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 21.83,
-                  "averageDraftPosition": 30.57,
+                  "averageDraftPosition": 30.51,
                   "percentChange": 0.0,
                   "percentOwned": 99.7,
                   "percentStarted": 19.86
@@ -418353,7 +418353,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 18.24,
-                  "averageDraftPosition": 34.15,
+                  "averageDraftPosition": 34.25,
                   "percentChange": -0.04,
                   "percentOwned": 99.13,
                   "percentStarted": 93.77
@@ -420408,7 +420408,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 1.31,
-                  "averageDraftPosition": 96.26,
+                  "averageDraftPosition": 96.1,
                   "percentChange": 0.0,
                   "percentOwned": 82.79,
                   "percentStarted": 39.41
@@ -422669,8 +422669,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.69,
-                  "averageDraftPosition": 138.72,
-                  "percentChange": -0.07,
+                  "averageDraftPosition": 138.74,
+                  "percentChange": -0.08,
                   "percentOwned": 45.88,
                   "percentStarted": 4.73
                 },
@@ -424397,7 +424397,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 5.52,
-                  "averageDraftPosition": 73.65,
+                  "averageDraftPosition": 74.17,
                   "percentChange": -0.05,
                   "percentOwned": 98.47,
                   "percentStarted": 65.47
@@ -426082,56 +426082,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "3": 12.32,
-                      "4": 16.0,
-                      "24": 1.0
-                    },
-                    "appliedTotal": 29.32,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 25,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "0": 34.0,
-                      "1": 25.0,
-                      "2": 9.0,
-                      "3": 308.0,
-                      "4": 4.0,
-                      "5": 61.0,
-                      "6": 30.0,
-                      "7": 15.0,
-                      "8": 12.0,
-                      "9": 6.0,
-                      "10": 3.0,
-                      "11": 5.0,
-                      "12": 2.0,
-                      "13": 1.0,
-                      "17": 1.0,
-                      "21": 73.53,
-                      "22": 308.0,
-                      "23": 5.0,
-                      "24": 10.0,
-                      "27": 2.0,
-                      "28": 1.0,
-                      "33": 1.0,
-                      "39": 2.0,
-                      "40": 10.0,
-                      "64": 3.0,
-                      "65": 1.0,
-                      "68": 1.0,
-                      "155": 1.0,
-                      "158": 24.0,
-                      "175": 4.0,
-                      "210": 1.0,
-                      "211": 19.0,
-                      "212": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 22.481150974600002,
                     "appliedStats": {
                       "19": 0.710932032,
@@ -426204,6 +426154,56 @@
                       "210": 5.0,
                       "211": 66.09328586,
                       "212": 6.118988463
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "3": 12.32,
+                      "4": 16.0,
+                      "24": 1.0
+                    },
+                    "appliedTotal": 29.32,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 25,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "0": 34.0,
+                      "1": 25.0,
+                      "2": 9.0,
+                      "3": 308.0,
+                      "4": 4.0,
+                      "5": 61.0,
+                      "6": 30.0,
+                      "7": 15.0,
+                      "8": 12.0,
+                      "9": 6.0,
+                      "10": 3.0,
+                      "11": 5.0,
+                      "12": 2.0,
+                      "13": 1.0,
+                      "17": 1.0,
+                      "21": 73.53,
+                      "22": 308.0,
+                      "23": 5.0,
+                      "24": 10.0,
+                      "27": 2.0,
+                      "28": 1.0,
+                      "33": 1.0,
+                      "39": 2.0,
+                      "40": 10.0,
+                      "64": 3.0,
+                      "65": 1.0,
+                      "68": 1.0,
+                      "155": 1.0,
+                      "158": 24.0,
+                      "175": 4.0,
+                      "210": 1.0,
+                      "211": 19.0,
+                      "212": 1.0
                     }
                   }
                 ],
@@ -426309,9 +426309,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.03,
-                  "averageDraftPosition": 166.4,
+                  "averageDraftPosition": 166.43,
                   "percentChange": -0.16,
-                  "percentOwned": 67.79,
+                  "percentOwned": 67.78,
                   "percentStarted": 6.87
                 },
                 "proTeamId": 5,
@@ -427770,34 +427770,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 1.0,
-                      "42": 1.9000000000000001
-                    },
-                    "appliedTotal": 2.9,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 5,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 1.0,
-                      "42": 19.0,
-                      "47": 3.0,
-                      "48": 1.0,
-                      "53": 1.0,
-                      "58": 1.0,
-                      "59": 2.0,
-                      "60": 19.0,
-                      "61": 19.0,
-                      "155": 1.0,
-                      "210": 1.0,
-                      "213": 1.0
-                    }
-                  },
-                  {
                     "appliedStats": {},
                     "appliedTotal": 0.0,
                     "externalId": "401873086",
@@ -427853,6 +427825,34 @@
                       "73": 0.631788422,
                       "210": 16.0,
                       "213": 36.21283575
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 1.0,
+                      "42": 1.9000000000000001
+                    },
+                    "appliedTotal": 2.9,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 5,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 1.0,
+                      "42": 19.0,
+                      "47": 3.0,
+                      "48": 1.0,
+                      "53": 1.0,
+                      "58": 1.0,
+                      "59": 2.0,
+                      "60": 19.0,
+                      "61": 19.0,
+                      "155": 1.0,
+                      "210": 1.0,
+                      "213": 1.0
                     }
                   },
                   {
@@ -427990,7 +427990,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Lamb",
-                "lastNewsDate": 1795745765000,
+                "lastNewsDate": 1796705218000,
                 "lastVideoDate": 1795373818000,
                 "outlooks": {
                   "outlooksByWeek": {
@@ -428010,7 +428010,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 43.06,
-                  "averageDraftPosition": 10.36,
+                  "averageDraftPosition": 10.35,
                   "percentChange": 0.0,
                   "percentOwned": 99.92,
                   "percentStarted": 99.44
@@ -429997,8 +429997,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.37,
-                  "averageDraftPosition": 151.14,
-                  "percentChange": -0.17,
+                  "averageDraftPosition": 151.27,
+                  "percentChange": -0.18,
                   "percentOwned": 88.87,
                   "percentStarted": 64.26
                 },
@@ -432057,7 +432057,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.07,
-                  "averageDraftPosition": 161.58,
+                  "averageDraftPosition": 161.64,
                   "percentChange": -0.13,
                   "percentOwned": 66.03,
                   "percentStarted": 42.24
@@ -434394,7 +434394,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 3.61,
-                  "averageDraftPosition": 95.51,
+                  "averageDraftPosition": 95.63,
                   "percentChange": -0.1,
                   "percentOwned": 93.83,
                   "percentStarted": 60.5
@@ -436328,7 +436328,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 167.54,
+                  "averageDraftPosition": 167.56,
                   "percentChange": -0.08,
                   "percentOwned": 31.55,
                   "percentStarted": 13.79
@@ -438034,54 +438034,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "3": 9.52,
-                      "4": 8.0,
-                      "20": -4.0,
-                      "24": 0.5
-                    },
-                    "appliedTotal": 14.02,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 19,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "0": 34.0,
-                      "1": 19.0,
-                      "2": 15.0,
-                      "3": 238.0,
-                      "4": 2.0,
-                      "5": 47.0,
-                      "6": 23.0,
-                      "7": 11.0,
-                      "8": 9.0,
-                      "9": 4.0,
-                      "10": 2.0,
-                      "11": 3.0,
-                      "12": 1.0,
-                      "13": 3.0,
-                      "14": 1.0,
-                      "20": 2.0,
-                      "21": 55.88,
-                      "22": 238.0,
-                      "23": 2.0,
-                      "24": 5.0,
-                      "27": 1.0,
-                      "39": 2.5,
-                      "40": 5.0,
-                      "64": 1.0,
-                      "73": 2.0,
-                      "156": 1.0,
-                      "158": 12.0,
-                      "175": 2.0,
-                      "210": 1.0,
-                      "211": 10.0
-                    }
-                  },
-                  {
                     "appliedAverage": 16.1044719842,
                     "appliedStats": {
                       "19": 1.033109652,
@@ -438154,6 +438106,54 @@
                       "210": 5.0,
                       "211": 56.32432805,
                       "212": 5.389342014
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "3": 9.52,
+                      "4": 8.0,
+                      "20": -4.0,
+                      "24": 0.5
+                    },
+                    "appliedTotal": 14.02,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 19,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "0": 34.0,
+                      "1": 19.0,
+                      "2": 15.0,
+                      "3": 238.0,
+                      "4": 2.0,
+                      "5": 47.0,
+                      "6": 23.0,
+                      "7": 11.0,
+                      "8": 9.0,
+                      "9": 4.0,
+                      "10": 2.0,
+                      "11": 3.0,
+                      "12": 1.0,
+                      "13": 3.0,
+                      "14": 1.0,
+                      "20": 2.0,
+                      "21": 55.88,
+                      "22": 238.0,
+                      "23": 2.0,
+                      "24": 5.0,
+                      "27": 1.0,
+                      "39": 2.5,
+                      "40": 5.0,
+                      "64": 1.0,
+                      "73": 2.0,
+                      "156": 1.0,
+                      "158": 12.0,
+                      "175": 2.0,
+                      "210": 1.0,
+                      "211": 10.0
                     }
                   }
                 ],
@@ -438254,7 +438254,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.0,
-                  "averageDraftPosition": 169.3,
+                  "averageDraftPosition": 169.31,
                   "percentChange": -0.02,
                   "percentOwned": 11.43,
                   "percentStarted": 7.26
@@ -438885,7 +438885,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.23,
-                  "averageDraftPosition": 162.11,
+                  "averageDraftPosition": 162.16,
                   "percentChange": -0.06,
                   "percentOwned": 46.77,
                   "percentStarted": 36.17
@@ -441177,7 +441177,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 169.18,
+                  "averageDraftPosition": 169.19,
                   "percentChange": 0.02,
                   "percentOwned": 14.19,
                   "percentStarted": 4.32
@@ -442509,38 +442509,6 @@
                   },
                   {
                     "appliedStats": {
-                      "53": 2.0,
-                      "42": 1.2000000000000002,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 9.2,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 5,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 2.0,
-                      "42": 12.0,
-                      "43": 1.0,
-                      "47": 2.0,
-                      "48": 1.0,
-                      "53": 2.0,
-                      "58": 2.0,
-                      "59": 4.0,
-                      "60": 6.0,
-                      "61": 12.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "183": 1.0,
-                      "210": 1.0,
-                      "213": 1.0
-                    }
-                  },
-                  {
-                    "appliedStats": {
                       "53": 5.0,
                       "42": 7.0,
                       "43": 6.0
@@ -442619,6 +442587,38 @@
                       "73": 0.416874492,
                       "210": 16.0,
                       "213": 27.47146279
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 2.0,
+                      "42": 1.2000000000000002,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 9.2,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 5,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 2.0,
+                      "42": 12.0,
+                      "43": 1.0,
+                      "47": 2.0,
+                      "48": 1.0,
+                      "53": 2.0,
+                      "58": 2.0,
+                      "59": 4.0,
+                      "60": 6.0,
+                      "61": 12.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "183": 1.0,
+                      "210": 1.0,
+                      "213": 1.0
                     }
                   },
                   {
@@ -442771,7 +442771,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 166.54,
+                  "averageDraftPosition": 166.56,
                   "percentChange": -0.06,
                   "percentOwned": 45.63,
                   "percentStarted": 13.36
@@ -444447,42 +444447,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 7.0,
-                      "42": 9.9,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 22.9,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 25,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 7.0,
-                      "42": 99.0,
-                      "43": 1.0,
-                      "47": 19.0,
-                      "48": 9.0,
-                      "49": 4.0,
-                      "50": 3.0,
-                      "51": 1.0,
-                      "53": 7.0,
-                      "54": 1.0,
-                      "58": 7.0,
-                      "59": 31.0,
-                      "60": 14.143,
-                      "61": 99.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "183": 1.0,
-                      "210": 1.0,
-                      "213": 7.0
-                    }
-                  },
-                  {
                     "appliedAverage": 8.774164,
                     "appliedStats": {
                       "53": 15.91018724,
@@ -444526,6 +444490,42 @@
                       "73": 0.121906923,
                       "210": 5.0,
                       "213": 9.01108468
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 7.0,
+                      "42": 9.9,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 22.9,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 25,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 7.0,
+                      "42": 99.0,
+                      "43": 1.0,
+                      "47": 19.0,
+                      "48": 9.0,
+                      "49": 4.0,
+                      "50": 3.0,
+                      "51": 1.0,
+                      "53": 7.0,
+                      "54": 1.0,
+                      "58": 7.0,
+                      "59": 31.0,
+                      "60": 14.143,
+                      "61": 99.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "183": 1.0,
+                      "210": 1.0,
+                      "213": 7.0
                     }
                   }
                 ],
@@ -444801,7 +444801,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 48.92,
-                  "averageDraftPosition": 7.41,
+                  "averageDraftPosition": 7.4,
                   "percentChange": 0.0,
                   "percentOwned": 99.92,
                   "percentStarted": 98.46
@@ -446656,54 +446656,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 5.0,
-                      "24": 9.5,
-                      "42": 4.3,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 24.8,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 25,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 15.0,
-                      "24": 95.0,
-                      "27": 19.0,
-                      "28": 9.0,
-                      "29": 4.0,
-                      "30": 3.0,
-                      "31": 1.0,
-                      "33": 3.0,
-                      "34": 1.0,
-                      "39": 6.333,
-                      "40": 95.0,
-                      "41": 5.0,
-                      "42": 43.0,
-                      "43": 1.0,
-                      "47": 8.0,
-                      "48": 4.0,
-                      "49": 2.0,
-                      "50": 1.0,
-                      "53": 5.0,
-                      "54": 1.0,
-                      "58": 8.0,
-                      "59": 49.0,
-                      "60": 8.6,
-                      "61": 43.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "183": 1.0,
-                      "210": 1.0,
-                      "212": 4.0,
-                      "213": 2.0
-                    }
-                  },
-                  {
                     "appliedAverage": 20.5721797592,
                     "appliedStats": {
                       "53": 21.17692447,
@@ -446770,6 +446722,54 @@
                       "210": 5.0,
                       "212": 18.4867027,
                       "213": 10.35762912
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 5.0,
+                      "24": 9.5,
+                      "42": 4.3,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 24.8,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 25,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 15.0,
+                      "24": 95.0,
+                      "27": 19.0,
+                      "28": 9.0,
+                      "29": 4.0,
+                      "30": 3.0,
+                      "31": 1.0,
+                      "33": 3.0,
+                      "34": 1.0,
+                      "39": 6.333,
+                      "40": 95.0,
+                      "41": 5.0,
+                      "42": 43.0,
+                      "43": 1.0,
+                      "47": 8.0,
+                      "48": 4.0,
+                      "49": 2.0,
+                      "50": 1.0,
+                      "53": 5.0,
+                      "54": 1.0,
+                      "58": 8.0,
+                      "59": 49.0,
+                      "60": 8.6,
+                      "61": 43.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "183": 1.0,
+                      "210": 1.0,
+                      "212": 4.0,
+                      "213": 2.0
                     }
                   }
                 ],
@@ -446875,7 +446875,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 17.64,
-                  "averageDraftPosition": 35.65,
+                  "averageDraftPosition": 35.63,
                   "percentChange": -0.01,
                   "percentOwned": 99.3,
                   "percentStarted": 77.42
@@ -448647,38 +448647,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 2.0,
-                      "42": 2.7
-                    },
-                    "appliedTotal": 4.7,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 19,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 2.0,
-                      "42": 27.0,
-                      "47": 5.0,
-                      "48": 2.0,
-                      "49": 1.0,
-                      "50": 1.0,
-                      "53": 2.0,
-                      "58": 6.0,
-                      "59": 16.0,
-                      "60": 13.5,
-                      "61": 27.0,
-                      "108": 1.0,
-                      "109": 1.0,
-                      "156": 1.0,
-                      "210": 1.0,
-                      "213": 2.0
-                    }
-                  },
-                  {
                     "appliedAverage": 15.108807976800003,
                     "appliedStats": {
                       "53": 27.1729748,
@@ -448722,6 +448690,38 @@
                       "73": 0.304337318,
                       "210": 5.0,
                       "213": 16.59214692
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 2.0,
+                      "42": 2.7
+                    },
+                    "appliedTotal": 4.7,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 19,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 2.0,
+                      "42": 27.0,
+                      "47": 5.0,
+                      "48": 2.0,
+                      "49": 1.0,
+                      "50": 1.0,
+                      "53": 2.0,
+                      "58": 6.0,
+                      "59": 16.0,
+                      "60": 13.5,
+                      "61": 27.0,
+                      "108": 1.0,
+                      "109": 1.0,
+                      "156": 1.0,
+                      "210": 1.0,
+                      "213": 2.0
                     }
                   }
                 ],
@@ -448827,7 +448827,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 8.1,
-                  "averageDraftPosition": 97.17,
+                  "averageDraftPosition": 96.85,
                   "percentChange": -0.04,
                   "percentOwned": 84.95,
                   "percentStarted": 42.64
@@ -450705,7 +450705,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 2.88,
-                  "averageDraftPosition": 92.09,
+                  "averageDraftPosition": 92.36,
                   "percentChange": -0.07,
                   "percentOwned": 95.93,
                   "percentStarted": 79.36
@@ -452489,7 +452489,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.74,
-                  "averageDraftPosition": 117.9,
+                  "averageDraftPosition": 118.03,
                   "percentChange": -0.1,
                   "percentOwned": 91.65,
                   "percentStarted": 51.3
@@ -453637,10 +453637,10 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 19.05,
-                  "averageDraftPosition": 57.74,
+                  "averageDraftPosition": 58.4,
                   "percentChange": -0.09,
                   "percentOwned": 98.69,
-                  "percentStarted": 90.59
+                  "percentStarted": 90.58
                 },
                 "proTeamId": 29,
                 "rankings": {
@@ -455186,49 +455186,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 4.0,
-                      "24": 5.1000000000000005,
-                      "42": 4.1000000000000005
-                    },
-                    "appliedTotal": 13.2,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 29,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 11.0,
-                      "24": 51.0,
-                      "27": 10.0,
-                      "28": 5.0,
-                      "29": 2.0,
-                      "30": 2.0,
-                      "31": 1.0,
-                      "33": 2.0,
-                      "34": 1.0,
-                      "39": 4.636,
-                      "40": 51.0,
-                      "41": 4.0,
-                      "42": 41.0,
-                      "47": 8.0,
-                      "48": 4.0,
-                      "49": 2.0,
-                      "50": 1.0,
-                      "53": 4.0,
-                      "58": 6.0,
-                      "59": 56.0,
-                      "60": 10.25,
-                      "61": 41.0,
-                      "156": 1.0,
-                      "210": 1.0,
-                      "212": 3.0,
-                      "213": 2.0
-                    }
-                  },
-                  {
                     "appliedAverage": 8.36,
                     "appliedStats": {
                       "53": 30.0,
@@ -455294,6 +455251,49 @@
                       "210": 15.0,
                       "212": 31.0,
                       "213": 12.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 4.0,
+                      "24": 5.1000000000000005,
+                      "42": 4.1000000000000005
+                    },
+                    "appliedTotal": 13.2,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 29,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 11.0,
+                      "24": 51.0,
+                      "27": 10.0,
+                      "28": 5.0,
+                      "29": 2.0,
+                      "30": 2.0,
+                      "31": 1.0,
+                      "33": 2.0,
+                      "34": 1.0,
+                      "39": 4.636,
+                      "40": 51.0,
+                      "41": 4.0,
+                      "42": 41.0,
+                      "47": 8.0,
+                      "48": 4.0,
+                      "49": 2.0,
+                      "50": 1.0,
+                      "53": 4.0,
+                      "58": 6.0,
+                      "59": 56.0,
+                      "60": 10.25,
+                      "61": 41.0,
+                      "156": 1.0,
+                      "210": 1.0,
+                      "212": 3.0,
+                      "213": 2.0
                     }
                   },
                   {
@@ -455715,7 +455715,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 2.8,
-                  "averageDraftPosition": 93.22,
+                  "averageDraftPosition": 93.64,
                   "percentChange": -0.09,
                   "percentOwned": 94.74,
                   "percentStarted": 49.3
@@ -457767,7 +457767,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.02,
-                  "averageDraftPosition": 136.53,
+                  "averageDraftPosition": 136.77,
                   "percentChange": -0.14,
                   "percentOwned": 88.37,
                   "percentStarted": 43.78
@@ -459725,7 +459725,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 167.77,
+                  "averageDraftPosition": 167.8,
                   "percentChange": -0.08,
                   "percentOwned": 32.8,
                   "percentStarted": 4.43
@@ -461375,43 +461375,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 1.0,
-                      "24": 2.5,
-                      "42": 0.6000000000000001
-                    },
-                    "appliedTotal": 4.1,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 25,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 6.0,
-                      "24": 25.0,
-                      "27": 5.0,
-                      "28": 2.0,
-                      "29": 1.0,
-                      "30": 1.0,
-                      "33": 1.0,
-                      "39": 4.167,
-                      "40": 25.0,
-                      "41": 1.0,
-                      "42": 6.0,
-                      "47": 1.0,
-                      "53": 1.0,
-                      "58": 1.0,
-                      "59": 10.0,
-                      "60": 6.0,
-                      "61": 6.0,
-                      "155": 1.0,
-                      "210": 1.0,
-                      "212": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 6.0346373638,
                     "appliedStats": {
                       "53": 3.574210972,
@@ -461477,6 +461440,43 @@
                       "210": 5.0,
                       "212": 9.281966622,
                       "213": 1.272950275
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 1.0,
+                      "24": 2.5,
+                      "42": 0.6000000000000001
+                    },
+                    "appliedTotal": 4.1,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 25,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 6.0,
+                      "24": 25.0,
+                      "27": 5.0,
+                      "28": 2.0,
+                      "29": 1.0,
+                      "30": 1.0,
+                      "33": 1.0,
+                      "39": 4.167,
+                      "40": 25.0,
+                      "41": 1.0,
+                      "42": 6.0,
+                      "47": 1.0,
+                      "53": 1.0,
+                      "58": 1.0,
+                      "59": 10.0,
+                      "60": 6.0,
+                      "61": 6.0,
+                      "155": 1.0,
+                      "210": 1.0,
+                      "212": 1.0
                     }
                   }
                 ],
@@ -461582,7 +461582,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 3.55,
-                  "averageDraftPosition": 91.47,
+                  "averageDraftPosition": 91.74,
                   "percentChange": -0.09,
                   "percentOwned": 95.95,
                   "percentStarted": 10.81
@@ -463270,7 +463270,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 167.09,
+                  "averageDraftPosition": 167.11,
                   "percentChange": -0.08,
                   "percentOwned": 53.03,
                   "percentStarted": 43.29
@@ -465632,7 +465632,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 23.66,
-                  "averageDraftPosition": 44.8,
+                  "averageDraftPosition": 44.59,
                   "percentChange": -0.03,
                   "percentOwned": 92.75,
                   "percentStarted": 69.5
@@ -467724,7 +467724,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.04,
-                  "averageDraftPosition": 168.3,
+                  "averageDraftPosition": 168.32,
                   "percentChange": -0.08,
                   "percentOwned": 36.55,
                   "percentStarted": 12.22
@@ -469340,9 +469340,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.21,
-                  "averageDraftPosition": 135.48,
+                  "averageDraftPosition": 135.51,
                   "percentChange": -0.06,
-                  "percentOwned": 57.46,
+                  "percentOwned": 57.45,
                   "percentStarted": 13.88
                 },
                 "proTeamId": 7,
@@ -471284,7 +471284,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 21.28,
-                  "averageDraftPosition": 31.15,
+                  "averageDraftPosition": 31.1,
                   "percentChange": -0.01,
                   "percentOwned": 99.26,
                   "percentStarted": 90.01
@@ -473229,7 +473229,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 14.58,
-                  "averageDraftPosition": 51.54,
+                  "averageDraftPosition": 51.48,
                   "percentChange": -0.02,
                   "percentOwned": 98.61,
                   "percentStarted": 76.94
@@ -475171,7 +475171,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 12.47,
-                  "averageDraftPosition": 48.62,
+                  "averageDraftPosition": 48.63,
                   "percentChange": -0.05,
                   "percentOwned": 97.68,
                   "percentStarted": 83.31
@@ -477186,8 +477186,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 5.36,
-                  "averageDraftPosition": 79.7,
-                  "percentChange": -0.05,
+                  "averageDraftPosition": 79.53,
+                  "percentChange": -0.04,
                   "percentOwned": 88.59,
                   "percentStarted": 20.92
                 },
@@ -478976,10 +478976,10 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.39,
-                  "averageDraftPosition": 129.69,
+                  "averageDraftPosition": 129.73,
                   "percentChange": -0.09,
                   "percentOwned": 84.97,
-                  "percentStarted": 34.65
+                  "percentStarted": 34.64
                 },
                 "proTeamId": 23,
                 "rankings": {
@@ -480851,7 +480851,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.97,
-                  "averageDraftPosition": 125.69,
+                  "averageDraftPosition": 125.98,
                   "percentChange": -0.14,
                   "percentOwned": 90.24,
                   "percentStarted": 63.78
@@ -482678,7 +482678,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.68,
-                  "averageDraftPosition": 131.12,
+                  "averageDraftPosition": 131.36,
                   "percentChange": -0.13,
                   "percentOwned": 91.73,
                   "percentStarted": 62.63
@@ -484674,9 +484674,9 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.1,
-                  "averageDraftPosition": 157.24,
+                  "averageDraftPosition": 157.28,
                   "percentChange": -0.09,
-                  "percentOwned": 59.74,
+                  "percentOwned": 59.73,
                   "percentStarted": 38.93
                 },
                 "proTeamId": 12,
@@ -486973,7 +486973,7 @@
                   "averageDraftPosition": 169.46,
                   "percentChange": -0.05,
                   "percentOwned": 21.15,
-                  "percentStarted": 7.45
+                  "percentStarted": 7.44
                 },
                 "proTeamId": 14,
                 "rankings": {
@@ -488296,7 +488296,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.02,
-                  "averageDraftPosition": 167.57,
+                  "averageDraftPosition": 167.6,
                   "percentChange": -0.11,
                   "percentOwned": 32.24,
                   "percentStarted": 1.44
@@ -490220,7 +490220,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 168.65,
+                  "averageDraftPosition": 168.67,
                   "percentChange": -0.07,
                   "percentOwned": 32.5,
                   "percentStarted": 13.13
@@ -491874,49 +491874,6 @@
                   },
                   {
                     "appliedStats": {
-                      "53": 1.0,
-                      "24": 2.5,
-                      "25": 6.0,
-                      "42": 0.6000000000000001
-                    },
-                    "appliedTotal": 10.1,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 5,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 4.0,
-                      "24": 25.0,
-                      "25": 1.0,
-                      "27": 5.0,
-                      "28": 2.0,
-                      "29": 1.0,
-                      "30": 1.0,
-                      "39": 6.25,
-                      "40": 25.0,
-                      "41": 1.0,
-                      "42": 6.0,
-                      "47": 1.0,
-                      "53": 1.0,
-                      "58": 2.0,
-                      "59": 4.0,
-                      "60": 6.0,
-                      "61": 6.0,
-                      "114": 30.0,
-                      "116": 3.0,
-                      "117": 1.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "180": 1.0,
-                      "210": 1.0,
-                      "212": 1.0
-                    }
-                  },
-                  {
-                    "appliedStats": {
                       "53": 3.0,
                       "24": 1.1,
                       "42": 2.0
@@ -491964,6 +491921,49 @@
                     "statSourceId": 1,
                     "statSplitTypeId": 2,
                     "stats": {}
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 1.0,
+                      "24": 2.5,
+                      "25": 6.0,
+                      "42": 0.6000000000000001
+                    },
+                    "appliedTotal": 10.1,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 5,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 4.0,
+                      "24": 25.0,
+                      "25": 1.0,
+                      "27": 5.0,
+                      "28": 2.0,
+                      "29": 1.0,
+                      "30": 1.0,
+                      "39": 6.25,
+                      "40": 25.0,
+                      "41": 1.0,
+                      "42": 6.0,
+                      "47": 1.0,
+                      "53": 1.0,
+                      "58": 2.0,
+                      "59": 4.0,
+                      "60": 6.0,
+                      "61": 6.0,
+                      "114": 30.0,
+                      "116": 3.0,
+                      "117": 1.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "180": 1.0,
+                      "210": 1.0,
+                      "212": 1.0
+                    }
                   },
                   {
                     "appliedAverage": 8.623734542600001,
@@ -492115,7 +492115,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.4,
-                  "averageDraftPosition": 162.08,
+                  "averageDraftPosition": 162.12,
                   "percentChange": -0.02,
                   "percentOwned": 30.82,
                   "percentStarted": 20.57
@@ -493987,84 +493987,6 @@
                   },
                   {
                     "appliedStats": {
-                      "96": 2.0,
-                      "128": 0.0,
-                      "129": 0.0,
-                      "130": 0.0,
-                      "99": 5.0,
-                      "132": -1.0,
-                      "133": 0.0,
-                      "134": 0.0,
-                      "135": 0.0,
-                      "136": 0.0,
-                      "89": 0.0,
-                      "90": 0.0,
-                      "123": 0.0,
-                      "91": 3.0,
-                      "92": 0.0,
-                      "124": 0.0,
-                      "95": 2.0
-                    },
-                    "appliedTotal": 11.0,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 5,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "89": 0.0,
-                      "90": 0.0,
-                      "91": 1.0,
-                      "92": 0.0,
-                      "95": 1.0,
-                      "96": 1.0,
-                      "99": 5.0,
-                      "100": 10.0,
-                      "106": 1.0,
-                      "107": 35.0,
-                      "108": 37.0,
-                      "109": 72.0,
-                      "110": 24.0,
-                      "111": 14.0,
-                      "112": 4.0,
-                      "113": 8.0,
-                      "114": 30.0,
-                      "115": 11.0,
-                      "116": 3.0,
-                      "117": 1.0,
-                      "118": 1.0,
-                      "120": 10.0,
-                      "121": 0.0,
-                      "122": 0.0,
-                      "123": 0.0,
-                      "124": 0.0,
-                      "127": 358.0,
-                      "128": 0.0,
-                      "129": 0.0,
-                      "130": 0.0,
-                      "131": 0.0,
-                      "132": 1.0,
-                      "133": 0.0,
-                      "134": 0.0,
-                      "135": 0.0,
-                      "136": 0.0,
-                      "155": 1.0,
-                      "187": 10.0,
-                      "188": 0.0,
-                      "189": 0.0,
-                      "190": 1.0,
-                      "191": 0.0,
-                      "192": 0.0,
-                      "193": 0.0,
-                      "194": 0.0,
-                      "195": 0.0,
-                      "210": 1.0
-                    }
-                  },
-                  {
-                    "appliedStats": {
                       "128": 0.0,
                       "129": 0.0,
                       "130": 2.0,
@@ -494219,6 +494141,84 @@
                       "136": 0.170374444,
                       "137": 347.1610761,
                       "210": 16.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "96": 2.0,
+                      "128": 0.0,
+                      "129": 0.0,
+                      "130": 0.0,
+                      "99": 5.0,
+                      "132": -1.0,
+                      "133": 0.0,
+                      "134": 0.0,
+                      "135": 0.0,
+                      "136": 0.0,
+                      "89": 0.0,
+                      "90": 0.0,
+                      "123": 0.0,
+                      "91": 3.0,
+                      "92": 0.0,
+                      "124": 0.0,
+                      "95": 2.0
+                    },
+                    "appliedTotal": 11.0,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 5,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "89": 0.0,
+                      "90": 0.0,
+                      "91": 1.0,
+                      "92": 0.0,
+                      "95": 1.0,
+                      "96": 1.0,
+                      "99": 5.0,
+                      "100": 10.0,
+                      "106": 1.0,
+                      "107": 35.0,
+                      "108": 37.0,
+                      "109": 72.0,
+                      "110": 24.0,
+                      "111": 14.0,
+                      "112": 4.0,
+                      "113": 8.0,
+                      "114": 30.0,
+                      "115": 11.0,
+                      "116": 3.0,
+                      "117": 1.0,
+                      "118": 1.0,
+                      "120": 10.0,
+                      "121": 0.0,
+                      "122": 0.0,
+                      "123": 0.0,
+                      "124": 0.0,
+                      "127": 358.0,
+                      "128": 0.0,
+                      "129": 0.0,
+                      "130": 0.0,
+                      "131": 0.0,
+                      "132": 1.0,
+                      "133": 0.0,
+                      "134": 0.0,
+                      "135": 0.0,
+                      "136": 0.0,
+                      "155": 1.0,
+                      "187": 10.0,
+                      "188": 0.0,
+                      "189": 0.0,
+                      "190": 1.0,
+                      "191": 0.0,
+                      "192": 0.0,
+                      "193": 0.0,
+                      "194": 0.0,
+                      "195": 0.0,
+                      "210": 1.0
                     }
                   },
                   {
@@ -494409,7 +494409,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.13,
-                  "averageDraftPosition": 166.3,
+                  "averageDraftPosition": 166.32,
                   "percentChange": -0.17,
                   "percentOwned": 70.33,
                   "percentStarted": 50.2
@@ -496049,7 +496049,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.71,
-                  "averageDraftPosition": 143.41,
+                  "averageDraftPosition": 143.55,
                   "percentChange": -0.08,
                   "percentOwned": 78.51,
                   "percentStarted": 17.53
@@ -498124,7 +498124,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 23.2,
-                  "averageDraftPosition": 49.02,
+                  "averageDraftPosition": 48.83,
                   "percentChange": -0.01,
                   "percentOwned": 95.56,
                   "percentStarted": 60.27
@@ -499991,10 +499991,10 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 11.09,
-                  "averageDraftPosition": 55.54,
+                  "averageDraftPosition": 55.43,
                   "percentChange": -0.02,
                   "percentOwned": 97.89,
-                  "percentStarted": 80.58
+                  "percentStarted": 80.57
                 },
                 "proTeamId": 29,
                 "rankings": {
@@ -501490,44 +501490,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 5.0,
-                      "42": 9.4,
-                      "43": 6.0,
-                      "44": 2.0
-                    },
-                    "appliedTotal": 22.4,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 29,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 5.0,
-                      "42": 94.0,
-                      "43": 1.0,
-                      "44": 1.0,
-                      "47": 18.0,
-                      "48": 9.0,
-                      "49": 4.0,
-                      "50": 3.0,
-                      "51": 1.0,
-                      "53": 5.0,
-                      "54": 1.0,
-                      "58": 10.0,
-                      "59": 45.0,
-                      "60": 18.8,
-                      "61": 94.0,
-                      "156": 1.0,
-                      "158": 8.0,
-                      "184": 1.0,
-                      "210": 1.0,
-                      "213": 4.0
-                    }
-                  },
-                  {
                     "appliedAverage": 12.435294117647059,
                     "appliedStats": {
                       "53": 70.0,
@@ -501576,6 +501538,44 @@
                       "185": 2.0,
                       "210": 17.0,
                       "213": 54.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 5.0,
+                      "42": 9.4,
+                      "43": 6.0,
+                      "44": 2.0
+                    },
+                    "appliedTotal": 22.4,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 29,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 5.0,
+                      "42": 94.0,
+                      "43": 1.0,
+                      "44": 1.0,
+                      "47": 18.0,
+                      "48": 9.0,
+                      "49": 4.0,
+                      "50": 3.0,
+                      "51": 1.0,
+                      "53": 5.0,
+                      "54": 1.0,
+                      "58": 10.0,
+                      "59": 45.0,
+                      "60": 18.8,
+                      "61": 94.0,
+                      "156": 1.0,
+                      "158": 8.0,
+                      "184": 1.0,
+                      "210": 1.0,
+                      "213": 4.0
                     }
                   },
                   {
@@ -501898,7 +501898,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 9.77,
-                  "averageDraftPosition": 79.84,
+                  "averageDraftPosition": 79.58,
                   "percentChange": -0.02,
                   "percentOwned": 70.48,
                   "percentStarted": 10.43
@@ -502975,7 +502975,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 1.02,
-                  "averageDraftPosition": 101.55,
+                  "averageDraftPosition": 101.36,
                   "percentChange": -0.01,
                   "percentOwned": 81.23,
                   "percentStarted": 62.3
@@ -505293,7 +505293,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.49,
-                  "averageDraftPosition": 149.25,
+                  "averageDraftPosition": 149.38,
                   "percentChange": -0.13,
                   "percentOwned": 82.54,
                   "percentStarted": 37.86
@@ -506733,34 +506733,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 1.0,
-                      "42": 1.0
-                    },
-                    "appliedTotal": 2.0,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 29,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 1.0,
-                      "42": 10.0,
-                      "47": 2.0,
-                      "48": 1.0,
-                      "53": 1.0,
-                      "58": 5.0,
-                      "59": 6.0,
-                      "60": 10.0,
-                      "61": 10.0,
-                      "156": 1.0,
-                      "210": 1.0,
-                      "213": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 8.218181818181819,
                     "appliedStats": {
                       "53": 33.0,
@@ -506805,6 +506777,34 @@
                       "186": 2.0,
                       "210": 11.0,
                       "213": 22.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 1.0,
+                      "42": 1.0
+                    },
+                    "appliedTotal": 2.0,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 29,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 1.0,
+                      "42": 10.0,
+                      "47": 2.0,
+                      "48": 1.0,
+                      "53": 1.0,
+                      "58": 5.0,
+                      "59": 6.0,
+                      "60": 10.0,
+                      "61": 10.0,
+                      "156": 1.0,
+                      "210": 1.0,
+                      "213": 1.0
                     }
                   },
                   {
@@ -507160,7 +507160,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 3.49,
-                  "averageDraftPosition": 92.62,
+                  "averageDraftPosition": 93.05,
                   "percentChange": -0.11,
                   "percentOwned": 95.69,
                   "percentStarted": 65.37
@@ -512826,8 +512826,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.59,
-                  "averageDraftPosition": 148.87,
-                  "percentChange": -0.16,
+                  "averageDraftPosition": 149.03,
+                  "percentChange": -0.17,
                   "percentOwned": 82.62,
                   "percentStarted": 13.13
                 },
@@ -514269,18 +514269,6 @@
                     }
                   },
                   {
-                    "appliedStats": {},
-                    "appliedTotal": 0.0,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 25,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {}
-                  },
-                  {
                     "appliedAverage": 16.27501038775,
                     "appliedStats": {
                       "53": 17.93285304,
@@ -514353,6 +514341,18 @@
                       "212": 4.82061229,
                       "213": 10.84116121
                     }
+                  },
+                  {
+                    "appliedStats": {},
+                    "appliedTotal": 0.0,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 25,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {}
                   }
                 ],
                 "universeId": 2
@@ -514456,7 +514456,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 165.63,
+                  "averageDraftPosition": 165.66,
                   "percentChange": -0.09,
                   "percentOwned": 47.5,
                   "percentStarted": 18.73
@@ -519752,7 +519752,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.32,
-                  "averageDraftPosition": 165.2,
+                  "averageDraftPosition": 165.21,
                   "percentChange": -0.11,
                   "percentOwned": 45.74,
                   "percentStarted": 17.08
@@ -523452,7 +523452,7 @@
                   "auctionValueAverage": 0.0,
                   "averageDraftPosition": 169.9,
                   "percentChange": 0.01,
-                  "percentOwned": 2.24,
+                  "percentOwned": 2.23,
                   "percentStarted": 1.29
                 },
                 "proTeamId": 22,
@@ -524566,7 +524566,7 @@
         }
       },
       "roster": {
-        "appliedStatTotal": 245.48000000000002,
+        "appliedStatTotal": 243.48000000000002,
         "entries": [
           {
             "acquisitionDate": 1788810277161,
@@ -526684,7 +526684,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 15.61,
-                  "averageDraftPosition": 54.43,
+                  "averageDraftPosition": 54.28,
                   "percentChange": -0.04,
                   "percentOwned": 96.55,
                   "percentStarted": 21.9
@@ -528527,7 +528527,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 7.11,
-                  "averageDraftPosition": 89.7,
+                  "averageDraftPosition": 89.49,
                   "percentChange": -0.04,
                   "percentOwned": 93.23,
                   "percentStarted": 23.49
@@ -530300,18 +530300,6 @@
                     }
                   },
                   {
-                    "appliedStats": {},
-                    "appliedTotal": 0.0,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 19,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {}
-                  },
-                  {
                     "appliedAverage": 13.64278063625,
                     "appliedStats": {
                       "53": 8.18843714,
@@ -530379,6 +530367,18 @@
                       "212": 14.41709192,
                       "213": 3.33036095
                     }
+                  },
+                  {
+                    "appliedStats": {},
+                    "appliedTotal": 0.0,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 19,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {}
                   }
                 ],
                 "universeId": 2
@@ -530482,7 +530482,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.56,
-                  "averageDraftPosition": 144.75,
+                  "averageDraftPosition": 144.88,
                   "percentChange": -0.1,
                   "percentOwned": 63.54,
                   "percentStarted": 17.17
@@ -532269,9 +532269,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.43,
-                  "averageDraftPosition": 151.41,
+                  "averageDraftPosition": 151.52,
                   "percentChange": -0.09,
-                  "percentOwned": 65.36,
+                  "percentOwned": 65.35,
                   "percentStarted": 14.03
                 },
                 "proTeamId": 16,
@@ -533488,35 +533488,6 @@
                     "stats": {}
                   },
                   {
-                    "appliedStats": {
-                      "53": 4.0,
-                      "42": 2.1
-                    },
-                    "appliedTotal": 6.1,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 16,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 4.0,
-                      "42": 21.0,
-                      "47": 4.0,
-                      "48": 2.0,
-                      "49": 1.0,
-                      "53": 4.0,
-                      "58": 5.0,
-                      "59": 6.0,
-                      "60": 5.25,
-                      "61": 21.0,
-                      "155": 1.0,
-                      "210": 1.0,
-                      "213": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 9.65,
                     "appliedStats": {
                       "53": 42.0,
@@ -533572,6 +533543,35 @@
                       "210": 14.0,
                       "212": 2.0,
                       "213": 26.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 4.0,
+                      "42": 2.1
+                    },
+                    "appliedTotal": 6.1,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 16,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 4.0,
+                      "42": 21.0,
+                      "47": 4.0,
+                      "48": 2.0,
+                      "49": 1.0,
+                      "53": 4.0,
+                      "58": 5.0,
+                      "59": 6.0,
+                      "60": 5.25,
+                      "61": 21.0,
+                      "155": 1.0,
+                      "210": 1.0,
+                      "213": 1.0
                     }
                   },
                   {
@@ -533925,7 +533925,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.43,
-                  "averageDraftPosition": 151.27,
+                  "averageDraftPosition": 151.36,
                   "percentChange": -0.1,
                   "percentOwned": 68.39,
                   "percentStarted": 29.18
@@ -535814,7 +535814,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.25,
-                  "averageDraftPosition": 151.67,
+                  "averageDraftPosition": 151.77,
                   "percentChange": -0.17,
                   "percentOwned": 88.48,
                   "percentStarted": 23.29
@@ -537681,8 +537681,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.08,
-                  "averageDraftPosition": 168.07,
-                  "percentChange": 0.22,
+                  "averageDraftPosition": 168.08,
+                  "percentChange": 0.21,
                   "percentOwned": 18.23,
                   "percentStarted": 8.58
                 },
@@ -539295,7 +539295,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.02,
-                  "averageDraftPosition": 166.39,
+                  "averageDraftPosition": 166.4,
                   "percentChange": -0.13,
                   "percentOwned": 68.32,
                   "percentStarted": 42.85
@@ -541428,7 +541428,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.2,
-                  "averageDraftPosition": 164.6,
+                  "averageDraftPosition": 164.63,
                   "percentChange": -0.02,
                   "percentOwned": 30.05,
                   "percentStarted": 13.22
@@ -543172,7 +543172,7 @@
             "pendingTransactionIds": null,
             "playerId": -16022,
             "playerPoolEntry": {
-              "appliedStatTotal": 15.0,
+              "appliedStatTotal": 13.0,
               "id": -16022,
               "keeperValue": 0,
               "keeperValueFuture": 0,
@@ -543228,7 +543228,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.11,
-                  "averageDraftPosition": 169.07,
+                  "averageDraftPosition": 169.08,
                   "percentChange": 0.0,
                   "percentOwned": 6.47,
                   "percentStarted": 6.11
@@ -544895,9 +544895,9 @@
                     }
                   },
                   {
-                    "appliedAverage": 3.1538461538461537,
+                    "appliedAverage": 3.0,
                     "appliedStats": {
-                      "96": 12.0,
+                      "96": 10.0,
                       "128": 0.0,
                       "97": 4.0,
                       "129": 0.0,
@@ -544916,7 +544916,7 @@
                       "124": -6.0,
                       "95": 14.0
                     },
-                    "appliedTotal": 41.0,
+                    "appliedTotal": 39.0,
                     "externalId": "2026",
                     "id": "002026",
                     "proTeamId": 0,
@@ -544930,7 +544930,7 @@
                       "91": 0.0,
                       "92": 3.0,
                       "95": 7.0,
-                      "96": 6.0,
+                      "96": 5.0,
                       "97": 2.0,
                       "99": 23.0,
                       "100": 46.0,
@@ -544978,7 +544978,6 @@
                   },
                   {
                     "appliedStats": {
-                      "96": 2.0,
                       "128": 0.0,
                       "129": 0.0,
                       "130": 2.0,
@@ -544996,7 +544995,7 @@
                       "124": 0.0,
                       "95": 4.0
                     },
-                    "appliedTotal": 8.0,
+                    "appliedTotal": 6.0,
                     "externalId": "401873104",
                     "id": "01401873104",
                     "proTeamId": 22,
@@ -545010,7 +545009,6 @@
                       "91": 0.0,
                       "92": 0.0,
                       "95": 2.0,
-                      "96": 1.0,
                       "99": 1.0,
                       "100": 2.0,
                       "107": 20.0,
@@ -546632,48 +546630,6 @@
                     "stats": {}
                   },
                   {
-                    "appliedStats": {
-                      "53": 2.0,
-                      "24": 2.1,
-                      "42": 1.1,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 11.2,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 19,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 8.0,
-                      "24": 21.0,
-                      "27": 4.0,
-                      "28": 2.0,
-                      "29": 1.0,
-                      "33": 1.0,
-                      "39": 2.625,
-                      "40": 21.0,
-                      "41": 2.0,
-                      "42": 11.0,
-                      "43": 1.0,
-                      "47": 2.0,
-                      "48": 1.0,
-                      "53": 2.0,
-                      "58": 2.0,
-                      "59": 16.0,
-                      "60": 5.5,
-                      "61": 11.0,
-                      "156": 1.0,
-                      "158": 6.0,
-                      "183": 1.0,
-                      "210": 1.0,
-                      "212": 3.0,
-                      "213": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 2.9123676222,
                     "appliedStats": {
                       "53": 3.864756473,
@@ -546737,6 +546693,48 @@
                       "210": 5.0,
                       "212": 3.294145145,
                       "213": 1.227116449
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 2.0,
+                      "24": 2.1,
+                      "42": 1.1,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 11.2,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 19,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 8.0,
+                      "24": 21.0,
+                      "27": 4.0,
+                      "28": 2.0,
+                      "29": 1.0,
+                      "33": 1.0,
+                      "39": 2.625,
+                      "40": 21.0,
+                      "41": 2.0,
+                      "42": 11.0,
+                      "43": 1.0,
+                      "47": 2.0,
+                      "48": 1.0,
+                      "53": 2.0,
+                      "58": 2.0,
+                      "59": 16.0,
+                      "60": 5.5,
+                      "61": 11.0,
+                      "156": 1.0,
+                      "158": 6.0,
+                      "183": 1.0,
+                      "210": 1.0,
+                      "212": 3.0,
+                      "213": 1.0
                     }
                   }
                 ],
@@ -546841,7 +546839,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.99,
-                  "averageDraftPosition": 120.61,
+                  "averageDraftPosition": 120.64,
                   "percentChange": -0.04,
                   "percentOwned": 77.61,
                   "percentStarted": 46.84
@@ -548694,10 +548692,10 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 4.02,
-                  "averageDraftPosition": 87.74,
+                  "averageDraftPosition": 87.6,
                   "percentChange": -0.07,
                   "percentOwned": 93.53,
-                  "percentStarted": 69.43
+                  "percentStarted": 69.42
                 },
                 "proTeamId": 8,
                 "rankings": {
@@ -552186,7 +552184,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Smith-Njigba",
-                "lastNewsDate": 1796000698000,
+                "lastNewsDate": 1796704756000,
                 "lastVideoDate": 1794784148000,
                 "outlooks": {
                   "outlooksByWeek": {
@@ -552205,7 +552203,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 56.52,
-                  "averageDraftPosition": 5.14,
+                  "averageDraftPosition": 5.15,
                   "percentChange": 0.0,
                   "percentOwned": 99.93,
                   "percentStarted": 97.45
@@ -554154,7 +554152,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 26.01,
-                  "averageDraftPosition": 31.75,
+                  "averageDraftPosition": 31.67,
                   "percentChange": -0.01,
                   "percentOwned": 97.75,
                   "percentStarted": 73.62
@@ -555974,46 +555972,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 4.0,
-                      "24": 2.6,
-                      "42": 3.7
-                    },
-                    "appliedTotal": 10.3,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 4,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 4.0,
-                      "24": 26.0,
-                      "27": 5.0,
-                      "28": 2.0,
-                      "29": 1.0,
-                      "30": 1.0,
-                      "39": 6.5,
-                      "40": 26.0,
-                      "41": 4.0,
-                      "42": 37.0,
-                      "47": 7.0,
-                      "48": 3.0,
-                      "49": 1.0,
-                      "50": 1.0,
-                      "53": 4.0,
-                      "58": 5.0,
-                      "59": 20.0,
-                      "60": 9.25,
-                      "61": 37.0,
-                      "156": 1.0,
-                      "210": 1.0,
-                      "212": 2.0,
-                      "213": 2.0
-                    }
-                  },
-                  {
                     "appliedAverage": 16.956257679500002,
                     "appliedStats": {
                       "53": 62.81633502,
@@ -556080,6 +556038,46 @@
                       "210": 16.0,
                       "212": 58.24329143,
                       "213": 25.58892691
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 4.0,
+                      "24": 2.6,
+                      "42": 3.7
+                    },
+                    "appliedTotal": 10.3,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 4,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 4.0,
+                      "24": 26.0,
+                      "27": 5.0,
+                      "28": 2.0,
+                      "29": 1.0,
+                      "30": 1.0,
+                      "39": 6.5,
+                      "40": 26.0,
+                      "41": 4.0,
+                      "42": 37.0,
+                      "47": 7.0,
+                      "48": 3.0,
+                      "49": 1.0,
+                      "50": 1.0,
+                      "53": 4.0,
+                      "58": 5.0,
+                      "59": 20.0,
+                      "60": 9.25,
+                      "61": 37.0,
+                      "156": 1.0,
+                      "210": 1.0,
+                      "212": 2.0,
+                      "213": 2.0
                     }
                   },
                   {
@@ -556254,7 +556252,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 3.51,
-                  "averageDraftPosition": 100.15,
+                  "averageDraftPosition": 99.85,
                   "percentChange": -0.08,
                   "percentOwned": 89.5,
                   "percentStarted": 53.77
@@ -558096,7 +558094,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.63,
-                  "averageDraftPosition": 148.07,
+                  "averageDraftPosition": 148.17,
                   "percentChange": -0.12,
                   "percentOwned": 73.38,
                   "percentStarted": 16.4
@@ -560038,9 +560036,9 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.84,
-                  "averageDraftPosition": 130.48,
+                  "averageDraftPosition": 130.5,
                   "percentChange": -0.02,
-                  "percentOwned": 71.94,
+                  "percentOwned": 71.93,
                   "percentStarted": 36.98
                 },
                 "proTeamId": 14,
@@ -562291,7 +562289,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.02,
-                  "averageDraftPosition": 167.74,
+                  "averageDraftPosition": 167.76,
                   "percentChange": -0.12,
                   "percentOwned": 47.63,
                   "percentStarted": 8.08
@@ -564184,7 +564182,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.03,
-                  "averageDraftPosition": 166.54,
+                  "averageDraftPosition": 166.58,
                   "percentChange": -0.14,
                   "percentOwned": 58.22,
                   "percentStarted": 12.66
@@ -565249,7 +565247,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 2.8,
-                  "averageDraftPosition": 94.12,
+                  "averageDraftPosition": 94.62,
                   "percentChange": -0.1,
                   "percentOwned": 95.37,
                   "percentStarted": 79.05
@@ -568186,9 +568184,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.14,
-                  "averageDraftPosition": 124.5,
+                  "averageDraftPosition": 124.79,
                   "percentChange": -0.18,
-                  "percentOwned": 88.72,
+                  "percentOwned": 88.71,
                   "percentStarted": 48.47
                 },
                 "proTeamId": 34,
@@ -570369,7 +570367,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 13.49,
-                  "averageDraftPosition": 45.88,
+                  "averageDraftPosition": 45.8,
                   "percentChange": -0.03,
                   "percentOwned": 97.43,
                   "percentStarted": 81.11
@@ -571790,8 +571788,8 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.02,
-                  "averageDraftPosition": 167.45,
-                  "percentChange": -0.07,
+                  "averageDraftPosition": 167.46,
+                  "percentChange": -0.08,
                   "percentOwned": 52.79,
                   "percentStarted": 46.79
                 },
@@ -573786,81 +573784,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "96": 2.0,
-                      "128": 0.0,
-                      "129": 0.0,
-                      "130": 0.0,
-                      "99": 2.0,
-                      "132": -1.0,
-                      "133": 0.0,
-                      "134": 0.0,
-                      "135": 0.0,
-                      "136": 0.0,
-                      "89": 0.0,
-                      "90": 0.0,
-                      "123": 0.0,
-                      "91": 0.0,
-                      "92": 0.0,
-                      "124": 0.0
-                    },
-                    "appliedTotal": 3.0,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 4,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "89": 0.0,
-                      "90": 0.0,
-                      "91": 0.0,
-                      "92": 0.0,
-                      "96": 1.0,
-                      "99": 2.0,
-                      "100": 4.0,
-                      "107": 22.0,
-                      "108": 33.0,
-                      "109": 55.0,
-                      "110": 18.0,
-                      "111": 11.0,
-                      "112": 8.0,
-                      "113": 2.0,
-                      "114": 114.0,
-                      "115": 10.0,
-                      "116": 11.0,
-                      "117": 4.0,
-                      "118": 1.0,
-                      "120": 27.0,
-                      "121": 0.0,
-                      "122": 1.0,
-                      "123": 0.0,
-                      "124": 0.0,
-                      "127": 367.0,
-                      "128": 0.0,
-                      "129": 0.0,
-                      "130": 0.0,
-                      "131": 0.0,
-                      "132": 1.0,
-                      "133": 0.0,
-                      "134": 0.0,
-                      "135": 0.0,
-                      "136": 0.0,
-                      "156": 1.0,
-                      "187": 27.0,
-                      "188": 0.0,
-                      "189": 0.0,
-                      "190": 0.0,
-                      "191": 0.0,
-                      "192": 0.0,
-                      "193": 1.0,
-                      "194": 0.0,
-                      "195": 0.0,
-                      "210": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 4.6434848035,
                     "appliedStats": {
                       "96": 15.582929174,
@@ -573944,6 +573867,81 @@
                       "136": 0.211841119,
                       "137": 352.2389437,
                       "210": 16.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "96": 2.0,
+                      "128": 0.0,
+                      "129": 0.0,
+                      "130": 0.0,
+                      "99": 2.0,
+                      "132": -1.0,
+                      "133": 0.0,
+                      "134": 0.0,
+                      "135": 0.0,
+                      "136": 0.0,
+                      "89": 0.0,
+                      "90": 0.0,
+                      "123": 0.0,
+                      "91": 0.0,
+                      "92": 0.0,
+                      "124": 0.0
+                    },
+                    "appliedTotal": 3.0,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 4,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "89": 0.0,
+                      "90": 0.0,
+                      "91": 0.0,
+                      "92": 0.0,
+                      "96": 1.0,
+                      "99": 2.0,
+                      "100": 4.0,
+                      "107": 22.0,
+                      "108": 33.0,
+                      "109": 55.0,
+                      "110": 18.0,
+                      "111": 11.0,
+                      "112": 8.0,
+                      "113": 2.0,
+                      "114": 114.0,
+                      "115": 10.0,
+                      "116": 11.0,
+                      "117": 4.0,
+                      "118": 1.0,
+                      "120": 27.0,
+                      "121": 0.0,
+                      "122": 1.0,
+                      "123": 0.0,
+                      "124": 0.0,
+                      "127": 367.0,
+                      "128": 0.0,
+                      "129": 0.0,
+                      "130": 0.0,
+                      "131": 0.0,
+                      "132": 1.0,
+                      "133": 0.0,
+                      "134": 0.0,
+                      "135": 0.0,
+                      "136": 0.0,
+                      "156": 1.0,
+                      "187": 27.0,
+                      "188": 0.0,
+                      "189": 0.0,
+                      "190": 0.0,
+                      "191": 0.0,
+                      "192": 0.0,
+                      "193": 1.0,
+                      "194": 0.0,
+                      "195": 0.0,
+                      "210": 1.0
                     }
                   },
                   {
@@ -574131,7 +574129,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.41,
-                  "averageDraftPosition": 154.08,
+                  "averageDraftPosition": 154.18,
                   "percentChange": -0.07,
                   "percentOwned": 52.85,
                   "percentStarted": 6.3
@@ -575654,7 +575652,7 @@
                   "averageDraftPosition": 163.0,
                   "percentChange": -0.12,
                   "percentOwned": 64.43,
-                  "percentStarted": 29.91
+                  "percentStarted": 29.9
                 },
                 "proTeamId": 16,
                 "rankings": {
@@ -576829,40 +576827,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "24": 5.5,
-                      "25": 6.0
-                    },
-                    "appliedTotal": 11.5,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 16,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 14.0,
-                      "24": 55.0,
-                      "25": 1.0,
-                      "27": 11.0,
-                      "28": 5.0,
-                      "29": 2.0,
-                      "30": 2.0,
-                      "31": 1.0,
-                      "33": 2.0,
-                      "34": 1.0,
-                      "39": 3.929,
-                      "40": 55.0,
-                      "58": 2.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "179": 1.0,
-                      "210": 1.0,
-                      "212": 3.0
-                    }
-                  },
-                  {
                     "appliedAverage": 8.05625,
                     "appliedStats": {
                       "53": 14.0,
@@ -576921,6 +576885,40 @@
                       "210": 16.0,
                       "212": 45.0,
                       "213": 1.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "24": 5.5,
+                      "25": 6.0
+                    },
+                    "appliedTotal": 11.5,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 16,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 14.0,
+                      "24": 55.0,
+                      "25": 1.0,
+                      "27": 11.0,
+                      "28": 5.0,
+                      "29": 2.0,
+                      "30": 2.0,
+                      "31": 1.0,
+                      "33": 2.0,
+                      "34": 1.0,
+                      "39": 3.929,
+                      "40": 55.0,
+                      "58": 2.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "179": 1.0,
+                      "210": 1.0,
+                      "212": 3.0
                     }
                   },
                   {
@@ -577493,7 +577491,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 20.52,
-                  "averageDraftPosition": 31.11,
+                  "averageDraftPosition": 31.05,
                   "percentChange": -0.01,
                   "percentOwned": 99.13,
                   "percentStarted": 86.87
@@ -579307,7 +579305,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 2.46,
-                  "averageDraftPosition": 103.98,
+                  "averageDraftPosition": 104.09,
                   "percentChange": -0.11,
                   "percentOwned": 91.69,
                   "percentStarted": 69.65
@@ -581353,7 +581351,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.44,
-                  "averageDraftPosition": 164.02,
+                  "averageDraftPosition": 164.07,
                   "percentChange": -0.12,
                   "percentOwned": 58.65,
                   "percentStarted": 12.02
@@ -583325,9 +583323,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.97,
-                  "averageDraftPosition": 125.82,
+                  "averageDraftPosition": 126.09,
                   "percentChange": -0.11,
-                  "percentOwned": 88.43,
+                  "percentOwned": 88.42,
                   "percentStarted": 54.13
                 },
                 "proTeamId": 9,
@@ -585123,9 +585121,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 5.12,
-                  "averageDraftPosition": 105.34,
+                  "averageDraftPosition": 105.74,
                   "percentChange": -0.18,
-                  "percentOwned": 93.7,
+                  "percentOwned": 93.69,
                   "percentStarted": 87.05
                 },
                 "proTeamId": 7,
@@ -586759,7 +586757,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 12.41,
-                  "averageDraftPosition": 50.39,
+                  "averageDraftPosition": 50.35,
                   "percentChange": -0.03,
                   "percentOwned": 98.64,
                   "percentStarted": 32.04
@@ -588249,18 +588247,6 @@
                     }
                   },
                   {
-                    "appliedStats": {},
-                    "appliedTotal": 0.0,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 4,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {}
-                  },
-                  {
                     "appliedAverage": 13.077970149125003,
                     "appliedStats": {
                       "53": 68.63843126,
@@ -588305,6 +588291,18 @@
                       "210": 16.0,
                       "213": 43.35185372
                     }
+                  },
+                  {
+                    "appliedStats": {},
+                    "appliedTotal": 0.0,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 4,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {}
                   },
                   {
                     "appliedAverage": 17.687249675999997,
@@ -588454,7 +588452,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.06,
-                  "averageDraftPosition": 167.93,
+                  "averageDraftPosition": 167.95,
                   "percentChange": -0.06,
                   "percentOwned": 32.51,
                   "percentStarted": 14.98
@@ -590159,43 +590157,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "72": -2.0,
-                      "24": 1.7000000000000002,
-                      "25": 6.0
-                    },
-                    "appliedTotal": 5.7,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 4,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 7.0,
-                      "24": 17.0,
-                      "25": 1.0,
-                      "27": 3.0,
-                      "28": 1.0,
-                      "33": 1.0,
-                      "39": 2.429,
-                      "40": 17.0,
-                      "65": 1.0,
-                      "66": 1.0,
-                      "68": 1.0,
-                      "69": 1.0,
-                      "70": 1.0,
-                      "72": 1.0,
-                      "73": 1.0,
-                      "156": 1.0,
-                      "158": 6.0,
-                      "179": 1.0,
-                      "210": 1.0,
-                      "212": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 6.030779099250001,
                     "appliedStats": {
                       "53": 18.14690197,
@@ -590262,6 +590223,43 @@
                       "210": 16.0,
                       "212": 24.35650193,
                       "213": 7.051870143
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "72": -2.0,
+                      "24": 1.7000000000000002,
+                      "25": 6.0
+                    },
+                    "appliedTotal": 5.7,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 4,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 7.0,
+                      "24": 17.0,
+                      "25": 1.0,
+                      "27": 3.0,
+                      "28": 1.0,
+                      "33": 1.0,
+                      "39": 2.429,
+                      "40": 17.0,
+                      "65": 1.0,
+                      "66": 1.0,
+                      "68": 1.0,
+                      "69": 1.0,
+                      "70": 1.0,
+                      "72": 1.0,
+                      "73": 1.0,
+                      "156": 1.0,
+                      "158": 6.0,
+                      "179": 1.0,
+                      "210": 1.0,
+                      "212": 1.0
                     }
                   },
                   {
@@ -590413,7 +590411,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.43,
-                  "averageDraftPosition": 158.25,
+                  "averageDraftPosition": 158.32,
                   "percentChange": -0.04,
                   "percentOwned": 59.16,
                   "percentStarted": 52.82
@@ -592708,8 +592706,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.15,
-                  "averageDraftPosition": 165.41,
-                  "percentChange": -0.07,
+                  "averageDraftPosition": 165.42,
+                  "percentChange": -0.08,
                   "percentOwned": 47.41,
                   "percentStarted": 30.07
                 },
@@ -593801,8 +593799,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.02,
-                  "averageDraftPosition": 168.6,
-                  "percentChange": 0.11,
+                  "averageDraftPosition": 168.61,
+                  "percentChange": 0.1,
                   "percentOwned": 48.49,
                   "percentStarted": 41.07
                 },
@@ -595677,7 +595675,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 34.45,
-                  "averageDraftPosition": 14.27,
+                  "averageDraftPosition": 14.25,
                   "percentChange": 0.0,
                   "percentOwned": 99.85,
                   "percentStarted": 97.4
@@ -597160,48 +597158,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 13.0,
-                      "42": 21.900000000000002,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 40.9,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 16,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 13.0,
-                      "42": 219.0,
-                      "43": 1.0,
-                      "45": 1.0,
-                      "46": 1.0,
-                      "47": 43.0,
-                      "48": 21.0,
-                      "49": 10.0,
-                      "50": 8.0,
-                      "51": 4.0,
-                      "52": 2.0,
-                      "53": 13.0,
-                      "54": 2.0,
-                      "55": 1.0,
-                      "57": 1.0,
-                      "58": 19.0,
-                      "59": 105.0,
-                      "60": 16.846,
-                      "61": 219.0,
-                      "108": 1.0,
-                      "109": 1.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "210": 1.0,
-                      "213": 9.0
-                    }
-                  },
-                  {
                     "appliedAverage": 11.852941176470589,
                     "appliedStats": {
                       "53": 84.0,
@@ -597248,6 +597204,48 @@
                       "184": 2.0,
                       "210": 17.0,
                       "213": 47.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 13.0,
+                      "42": 21.900000000000002,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 40.9,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 16,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 13.0,
+                      "42": 219.0,
+                      "43": 1.0,
+                      "45": 1.0,
+                      "46": 1.0,
+                      "47": 43.0,
+                      "48": 21.0,
+                      "49": 10.0,
+                      "50": 8.0,
+                      "51": 4.0,
+                      "52": 2.0,
+                      "53": 13.0,
+                      "54": 2.0,
+                      "55": 1.0,
+                      "57": 1.0,
+                      "58": 19.0,
+                      "59": 105.0,
+                      "60": 16.846,
+                      "61": 219.0,
+                      "108": 1.0,
+                      "109": 1.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "210": 1.0,
+                      "213": 9.0
                     }
                   },
                   {
@@ -597618,7 +597616,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.6,
-                  "averageDraftPosition": 143.9,
+                  "averageDraftPosition": 144.05,
                   "percentChange": -0.11,
                   "percentOwned": 83.76,
                   "percentStarted": 43.78
@@ -599196,53 +599194,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 2.0,
-                      "24": 5.6000000000000005,
-                      "42": 3.2,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 16.8,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 16,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 11.0,
-                      "24": 56.0,
-                      "27": 11.0,
-                      "28": 5.0,
-                      "29": 2.0,
-                      "30": 2.0,
-                      "31": 1.0,
-                      "33": 2.0,
-                      "34": 1.0,
-                      "39": 5.091,
-                      "40": 56.0,
-                      "41": 2.0,
-                      "42": 32.0,
-                      "43": 1.0,
-                      "47": 6.0,
-                      "48": 3.0,
-                      "49": 1.0,
-                      "50": 1.0,
-                      "53": 2.0,
-                      "58": 3.0,
-                      "59": 28.0,
-                      "60": 16.0,
-                      "61": 32.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "185": 1.0,
-                      "210": 1.0,
-                      "212": 3.0,
-                      "213": 2.0
-                    }
-                  },
-                  {
                     "appliedAverage": 9.891666666666667,
                     "appliedStats": {
                       "53": 28.0,
@@ -599301,6 +599252,53 @@
                       "210": 12.0,
                       "212": 28.0,
                       "213": 9.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 2.0,
+                      "24": 5.6000000000000005,
+                      "42": 3.2,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 16.8,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 16,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 11.0,
+                      "24": 56.0,
+                      "27": 11.0,
+                      "28": 5.0,
+                      "29": 2.0,
+                      "30": 2.0,
+                      "31": 1.0,
+                      "33": 2.0,
+                      "34": 1.0,
+                      "39": 5.091,
+                      "40": 56.0,
+                      "41": 2.0,
+                      "42": 32.0,
+                      "43": 1.0,
+                      "47": 6.0,
+                      "48": 3.0,
+                      "49": 1.0,
+                      "50": 1.0,
+                      "53": 2.0,
+                      "58": 3.0,
+                      "59": 28.0,
+                      "60": 16.0,
+                      "61": 32.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "185": 1.0,
+                      "210": 1.0,
+                      "212": 3.0,
+                      "213": 2.0
                     }
                   },
                   {
@@ -599719,7 +599717,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.14,
-                  "averageDraftPosition": 161.6,
+                  "averageDraftPosition": 161.66,
                   "percentChange": -0.12,
                   "percentOwned": 67.87,
                   "percentStarted": 43.2
@@ -601611,7 +601609,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.18,
-                  "averageDraftPosition": 168.53,
+                  "averageDraftPosition": 168.51,
                   "percentChange": -0.01,
                   "percentOwned": 6.95,
                   "percentStarted": 2.96
@@ -603123,6 +603121,36 @@
                     }
                   },
                   {
+                    "appliedStats": {},
+                    "appliedTotal": 0.0,
+                    "externalId": "401873086",
+                    "id": "01401873086",
+                    "proTeamId": 5,
+                    "scoringPeriodId": 12,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "0": 1.0,
+                      "2": 1.0,
+                      "156": 1.0,
+                      "210": 1.0
+                    }
+                  },
+                  {
+                    "appliedAverage": 0.0,
+                    "appliedStats": {},
+                    "appliedTotal": 0.0,
+                    "externalId": "2026",
+                    "id": "122026",
+                    "proTeamId": 0,
+                    "scoringPeriodId": 0,
+                    "seasonId": 2026,
+                    "statSourceId": 1,
+                    "statSplitTypeId": 2,
+                    "stats": {}
+                  },
+                  {
                     "appliedStats": {
                       "3": 8.36,
                       "4": 8.0,
@@ -603180,36 +603208,6 @@
                       "211": 7.0,
                       "212": 4.0
                     }
-                  },
-                  {
-                    "appliedStats": {},
-                    "appliedTotal": 0.0,
-                    "externalId": "401873086",
-                    "id": "01401873086",
-                    "proTeamId": 5,
-                    "scoringPeriodId": 12,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "0": 1.0,
-                      "2": 1.0,
-                      "156": 1.0,
-                      "210": 1.0
-                    }
-                  },
-                  {
-                    "appliedAverage": 0.0,
-                    "appliedStats": {},
-                    "appliedTotal": 0.0,
-                    "externalId": "2026",
-                    "id": "122026",
-                    "proTeamId": 0,
-                    "scoringPeriodId": 0,
-                    "seasonId": 2026,
-                    "statSourceId": 1,
-                    "statSplitTypeId": 2,
-                    "stats": {}
                   },
                   {
                     "appliedAverage": 15.352355600800001,
@@ -605058,7 +605056,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 38.87,
-                  "averageDraftPosition": 12.36,
+                  "averageDraftPosition": 12.34,
                   "percentChange": 0.0,
                   "percentOwned": 99.91,
                   "percentStarted": 97.14
@@ -607019,7 +607017,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 8.26,
-                  "averageDraftPosition": 74.54,
+                  "averageDraftPosition": 74.38,
                   "percentChange": -0.08,
                   "percentOwned": 94.56,
                   "percentStarted": 16.42
@@ -608925,8 +608923,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 6.09,
-                  "averageDraftPosition": 79.68,
-                  "percentChange": -0.1,
+                  "averageDraftPosition": 80.17,
+                  "percentChange": -0.11,
                   "percentOwned": 97.3,
                   "percentStarted": 76.74
                 },
@@ -610717,7 +610715,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 1.2,
-                  "averageDraftPosition": 99.82,
+                  "averageDraftPosition": 99.68,
                   "percentChange": -0.03,
                   "percentOwned": 93.91,
                   "percentStarted": 85.26
@@ -612969,7 +612967,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 9.91,
-                  "averageDraftPosition": 78.99,
+                  "averageDraftPosition": 78.8,
                   "percentChange": -0.02,
                   "percentOwned": 87.85,
                   "percentStarted": 21.39
@@ -616466,10 +616464,10 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 7.4,
-                  "averageDraftPosition": 60.59,
+                  "averageDraftPosition": 60.61,
                   "percentChange": -0.05,
                   "percentOwned": 96.86,
-                  "percentStarted": 81.99
+                  "percentStarted": 81.98
                 },
                 "proTeamId": 28,
                 "rankings": {
@@ -618318,7 +618316,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 169.59,
+                  "averageDraftPosition": 169.6,
                   "percentChange": -0.09,
                   "percentOwned": 46.27,
                   "percentStarted": 27.06
@@ -619612,7 +619610,7 @@
                   "auctionValueAverage": 0.0,
                   "averageDraftPosition": 169.75,
                   "percentChange": 0.01,
-                  "percentOwned": 10.79,
+                  "percentOwned": 10.78,
                   "percentStarted": 8.47
                 },
                 "proTeamId": 15,
@@ -621334,7 +621332,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 12.42,
-                  "averageDraftPosition": 40.33,
+                  "averageDraftPosition": 40.75,
                   "percentChange": -0.03,
                   "percentOwned": 99.6,
                   "percentStarted": 87.55
@@ -623174,46 +623172,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "3": 12.24,
-                      "20": -2.0
-                    },
-                    "appliedTotal": 10.24,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 4,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "0": 46.0,
-                      "1": 24.0,
-                      "2": 22.0,
-                      "3": 306.0,
-                      "5": 61.0,
-                      "6": 30.0,
-                      "7": 15.0,
-                      "8": 12.0,
-                      "9": 6.0,
-                      "10": 3.0,
-                      "11": 4.0,
-                      "12": 2.0,
-                      "13": 4.0,
-                      "14": 2.0,
-                      "17": 1.0,
-                      "20": 1.0,
-                      "21": 52.17,
-                      "22": 306.0,
-                      "23": 1.0,
-                      "64": 5.0,
-                      "73": 1.0,
-                      "156": 1.0,
-                      "210": 1.0,
-                      "211": 14.0
-                    }
-                  },
-                  {
                     "appliedAverage": 18.755724484124997,
                     "appliedStats": {
                       "19": 2.584261676,
@@ -623286,6 +623244,46 @@
                       "210": 16.0,
                       "211": 206.2124429,
                       "212": 12.94103909
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "3": 12.24,
+                      "20": -2.0
+                    },
+                    "appliedTotal": 10.24,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 4,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "0": 46.0,
+                      "1": 24.0,
+                      "2": 22.0,
+                      "3": 306.0,
+                      "5": 61.0,
+                      "6": 30.0,
+                      "7": 15.0,
+                      "8": 12.0,
+                      "9": 6.0,
+                      "10": 3.0,
+                      "11": 4.0,
+                      "12": 2.0,
+                      "13": 4.0,
+                      "14": 2.0,
+                      "17": 1.0,
+                      "20": 1.0,
+                      "21": 52.17,
+                      "22": 306.0,
+                      "23": 1.0,
+                      "64": 5.0,
+                      "73": 1.0,
+                      "156": 1.0,
+                      "210": 1.0,
+                      "211": 14.0
                     }
                   },
                   {
@@ -623446,7 +623444,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Williams",
-                "lastNewsDate": 1795745582000,
+                "lastNewsDate": 1796705871000,
                 "lastVideoDate": 1796227568000,
                 "outlooks": {
                   "outlooksByWeek": {
@@ -623465,7 +623463,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 20.33,
-                  "averageDraftPosition": 31.66,
+                  "averageDraftPosition": 31.67,
                   "percentChange": -0.02,
                   "percentOwned": 99.46,
                   "percentStarted": 92.84
@@ -625536,7 +625534,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.0,
-                  "averageDraftPosition": 169.97,
+                  "averageDraftPosition": 169.98,
                   "percentChange": -0.01,
                   "percentOwned": 5.69,
                   "percentStarted": 0.13
@@ -626455,7 +626453,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 4.72,
-                  "averageDraftPosition": 106.87,
+                  "averageDraftPosition": 106.56,
                   "percentChange": -0.05,
                   "percentOwned": 82.97,
                   "percentStarted": 32.39
@@ -630053,7 +630051,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Wilson",
-                "lastNewsDate": 1796657794000,
+                "lastNewsDate": 1796707739000,
                 "lastVideoDate": 1791152237000,
                 "outlooks": {
                   "outlooksByWeek": {
@@ -630068,7 +630066,7 @@
                 "ownership": {
                   "auctionValueAverage": 0.0,
                   "averageDraftPosition": 169.6,
-                  "percentChange": 0.71,
+                  "percentChange": 0.67,
                   "percentOwned": 26.24,
                   "percentStarted": 8.4
                 },
@@ -632074,7 +632072,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 47.59,
-                  "averageDraftPosition": 4.52,
+                  "averageDraftPosition": 4.5,
                   "percentChange": 0.0,
                   "percentOwned": 99.91,
                   "percentStarted": 96.92
@@ -634105,7 +634103,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Pickens",
-                "lastNewsDate": 1795746027000,
+                "lastNewsDate": 1796706955000,
                 "lastVideoDate": 1795375382000,
                 "outlooks": {
                   "outlooksByWeek": {
@@ -634125,10 +634123,10 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 18.73,
-                  "averageDraftPosition": 35.0,
+                  "averageDraftPosition": 34.95,
                   "percentChange": -0.01,
                   "percentOwned": 99.23,
-                  "percentStarted": 90.42
+                  "percentStarted": 90.41
                 },
                 "proTeamId": 6,
                 "rankings": {
@@ -635956,7 +635954,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 4.4,
-                  "averageDraftPosition": 88.05,
+                  "averageDraftPosition": 87.88,
                   "percentChange": -0.08,
                   "percentOwned": 94.1,
                   "percentStarted": 72.27
@@ -637849,7 +637847,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 2.95,
-                  "averageDraftPosition": 106.23,
+                  "averageDraftPosition": 106.42,
                   "percentChange": -0.09,
                   "percentOwned": 95.22,
                   "percentStarted": 71.29
@@ -639853,9 +639851,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.58,
-                  "averageDraftPosition": 146.61,
+                  "averageDraftPosition": 146.76,
                   "percentChange": -0.11,
-                  "percentOwned": 75.3,
+                  "percentOwned": 75.29,
                   "percentStarted": 32.51
                 },
                 "proTeamId": 2,
@@ -641586,7 +641584,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 9.45,
-                  "averageDraftPosition": 82.78,
+                  "averageDraftPosition": 82.51,
                   "percentChange": -0.04,
                   "percentOwned": 91.57,
                   "percentStarted": 55.38
@@ -643428,7 +643426,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.18,
-                  "averageDraftPosition": 156.44,
+                  "averageDraftPosition": 156.54,
                   "percentChange": -0.13,
                   "percentOwned": 69.07,
                   "percentStarted": 61.69
@@ -645757,7 +645755,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 7.82,
-                  "averageDraftPosition": 70.44,
+                  "averageDraftPosition": 70.79,
                   "percentChange": -0.08,
                   "percentOwned": 97.4,
                   "percentStarted": 72.35
@@ -647557,7 +647555,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 25.47,
-                  "averageDraftPosition": 18.51,
+                  "averageDraftPosition": 18.55,
                   "percentChange": 0.0,
                   "percentOwned": 99.91,
                   "percentStarted": 93.54
@@ -649610,8 +649608,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.39,
-                  "averageDraftPosition": 163.14,
-                  "percentChange": -0.03,
+                  "averageDraftPosition": 163.19,
+                  "percentChange": -0.04,
                   "percentOwned": 37.08,
                   "percentStarted": 2.2
                 },
@@ -650811,7 +650809,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.15,
-                  "averageDraftPosition": 168.1,
+                  "averageDraftPosition": 168.13,
                   "percentChange": -0.18,
                   "percentOwned": 59.32,
                   "percentStarted": 3.78
@@ -652766,7 +652764,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 18.72,
-                  "averageDraftPosition": 69.64,
+                  "averageDraftPosition": 69.35,
                   "percentChange": 0.0,
                   "percentOwned": 78.76,
                   "percentStarted": 13.14
@@ -654323,7 +654321,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.0,
-                  "averageDraftPosition": 169.43,
+                  "averageDraftPosition": 169.45,
                   "percentChange": 0.0,
                   "percentOwned": 2.39,
                   "percentStarted": 0.31
@@ -659553,7 +659551,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 10.26,
-                  "averageDraftPosition": 85.27,
+                  "averageDraftPosition": 84.98,
                   "percentChange": -0.05,
                   "percentOwned": 87.25,
                   "percentStarted": 53.51
@@ -661143,7 +661141,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 2.46,
-                  "averageDraftPosition": 105.54,
+                  "averageDraftPosition": 105.64,
                   "percentChange": -0.1,
                   "percentOwned": 88.01,
                   "percentStarted": 51.76
@@ -662867,7 +662865,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 3.13,
-                  "averageDraftPosition": 92.91,
+                  "averageDraftPosition": 93.08,
                   "percentChange": -0.09,
                   "percentOwned": 92.39,
                   "percentStarted": 67.58
@@ -664517,38 +664515,6 @@
                   },
                   {
                     "appliedStats": {
-                      "53": 5.0,
-                      "42": 6.1000000000000005
-                    },
-                    "appliedTotal": 11.1,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 5,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 5.0,
-                      "42": 61.0,
-                      "47": 12.0,
-                      "48": 6.0,
-                      "49": 3.0,
-                      "50": 2.0,
-                      "51": 1.0,
-                      "53": 5.0,
-                      "54": 1.0,
-                      "58": 9.0,
-                      "59": 31.0,
-                      "60": 12.2,
-                      "61": 61.0,
-                      "155": 1.0,
-                      "210": 1.0,
-                      "213": 2.0
-                    }
-                  },
-                  {
-                    "appliedStats": {
                       "53": 6.0,
                       "24": -0.30000000000000004,
                       "42": 5.2
@@ -664647,6 +664613,38 @@
                       "210": 16.0,
                       "212": 3.204624308,
                       "213": 37.50223265
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 5.0,
+                      "42": 6.1000000000000005
+                    },
+                    "appliedTotal": 11.1,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 5,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 5.0,
+                      "42": 61.0,
+                      "47": 12.0,
+                      "48": 6.0,
+                      "49": 3.0,
+                      "50": 2.0,
+                      "51": 1.0,
+                      "53": 5.0,
+                      "54": 1.0,
+                      "58": 9.0,
+                      "59": 31.0,
+                      "60": 12.2,
+                      "61": 61.0,
+                      "155": 1.0,
+                      "210": 1.0,
+                      "213": 2.0
                     }
                   },
                   {
@@ -664792,7 +664790,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Prescott",
-                "lastNewsDate": 1795745109000,
+                "lastNewsDate": 1796706366000,
                 "lastVideoDate": 1795389465000,
                 "outlooks": {
                   "outlooksByWeek": {
@@ -664812,7 +664810,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 5.1,
-                  "averageDraftPosition": 69.75,
+                  "averageDraftPosition": 70.11,
                   "percentChange": -0.09,
                   "percentOwned": 95.87,
                   "percentStarted": 70.13
@@ -666920,7 +666918,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 5.21,
-                  "averageDraftPosition": 88.55,
+                  "averageDraftPosition": 89.02,
                   "percentChange": -0.1,
                   "percentOwned": 97.16,
                   "percentStarted": 77.26
@@ -668620,45 +668618,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 7.0,
-                      "42": 5.7,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 18.7,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 19,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 7.0,
-                      "42": 57.0,
-                      "43": 1.0,
-                      "47": 11.0,
-                      "48": 5.0,
-                      "49": 2.0,
-                      "50": 2.0,
-                      "51": 1.0,
-                      "53": 7.0,
-                      "54": 1.0,
-                      "58": 11.0,
-                      "59": 9.0,
-                      "60": 8.143,
-                      "61": 57.0,
-                      "106": 1.0,
-                      "108": 1.0,
-                      "109": 1.0,
-                      "156": 1.0,
-                      "158": 6.0,
-                      "183": 1.0,
-                      "210": 1.0,
-                      "213": 4.0
-                    }
-                  },
-                  {
                     "appliedAverage": 12.3173509248,
                     "appliedStats": {
                       "53": 24.26242057,
@@ -668702,6 +668661,45 @@
                       "73": 0.264632775,
                       "210": 5.0,
                       "213": 13.22416552
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 7.0,
+                      "42": 5.7,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 18.7,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 19,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 7.0,
+                      "42": 57.0,
+                      "43": 1.0,
+                      "47": 11.0,
+                      "48": 5.0,
+                      "49": 2.0,
+                      "50": 2.0,
+                      "51": 1.0,
+                      "53": 7.0,
+                      "54": 1.0,
+                      "58": 11.0,
+                      "59": 9.0,
+                      "60": 8.143,
+                      "61": 57.0,
+                      "106": 1.0,
+                      "108": 1.0,
+                      "109": 1.0,
+                      "156": 1.0,
+                      "158": 6.0,
+                      "183": 1.0,
+                      "210": 1.0,
+                      "213": 4.0
                     }
                   }
                 ],
@@ -668807,7 +668805,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.6,
-                  "averageDraftPosition": 155.0,
+                  "averageDraftPosition": 155.09,
                   "percentChange": -0.06,
                   "percentOwned": 47.87,
                   "percentStarted": 11.81
@@ -672369,7 +672367,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 4.02,
-                  "averageDraftPosition": 87.57,
+                  "averageDraftPosition": 87.76,
                   "percentChange": -0.13,
                   "percentOwned": 94.68,
                   "percentStarted": 80.15
@@ -674469,7 +674467,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 46.57,
-                  "averageDraftPosition": 5.44,
+                  "averageDraftPosition": 5.43,
                   "percentChange": 0.0,
                   "percentOwned": 99.93,
                   "percentStarted": 98.37
@@ -676212,44 +676210,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 12.0,
-                      "42": 17.2
-                    },
-                    "appliedTotal": 29.2,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 4,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 12.0,
-                      "42": 172.0,
-                      "47": 34.0,
-                      "48": 17.0,
-                      "49": 8.0,
-                      "50": 6.0,
-                      "51": 3.0,
-                      "52": 1.0,
-                      "53": 12.0,
-                      "54": 2.0,
-                      "55": 1.0,
-                      "56": 1.0,
-                      "58": 23.0,
-                      "59": 66.0,
-                      "60": 14.333,
-                      "61": 172.0,
-                      "108": 1.0,
-                      "109": 1.0,
-                      "112": 1.0,
-                      "156": 1.0,
-                      "210": 1.0,
-                      "213": 8.0
-                    }
-                  },
-                  {
                     "appliedAverage": 20.1184809365625,
                     "appliedStats": {
                       "53": 115.0298529,
@@ -676312,6 +676272,44 @@
                       "210": 16.0,
                       "212": 2.992098249,
                       "213": 68.80476584
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 12.0,
+                      "42": 17.2
+                    },
+                    "appliedTotal": 29.2,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 4,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 12.0,
+                      "42": 172.0,
+                      "47": 34.0,
+                      "48": 17.0,
+                      "49": 8.0,
+                      "50": 6.0,
+                      "51": 3.0,
+                      "52": 1.0,
+                      "53": 12.0,
+                      "54": 2.0,
+                      "55": 1.0,
+                      "56": 1.0,
+                      "58": 23.0,
+                      "59": 66.0,
+                      "60": 14.333,
+                      "61": 172.0,
+                      "108": 1.0,
+                      "109": 1.0,
+                      "112": 1.0,
+                      "156": 1.0,
+                      "210": 1.0,
+                      "213": 8.0
                     }
                   },
                   {
@@ -676462,8 +676460,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 3.98,
-                  "averageDraftPosition": 101.75,
-                  "percentChange": -0.16,
+                  "averageDraftPosition": 102.14,
+                  "percentChange": -0.17,
                   "percentOwned": 89.02,
                   "percentStarted": 65.26
                 },
@@ -678390,7 +678388,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.99,
-                  "averageDraftPosition": 141.79,
+                  "averageDraftPosition": 141.93,
                   "percentChange": -0.08,
                   "percentOwned": 64.16,
                   "percentStarted": 22.93
@@ -680442,7 +680440,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 166.98,
+                  "averageDraftPosition": 167.0,
                   "percentChange": -0.02,
                   "percentOwned": 52.31,
                   "percentStarted": 29.46
@@ -681888,35 +681886,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 2.0,
-                      "42": 2.4000000000000004
-                    },
-                    "appliedTotal": 4.4,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 19,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 2.0,
-                      "42": 24.0,
-                      "47": 4.0,
-                      "48": 2.0,
-                      "49": 1.0,
-                      "53": 2.0,
-                      "58": 7.0,
-                      "59": 7.0,
-                      "60": 12.0,
-                      "61": 24.0,
-                      "156": 1.0,
-                      "210": 1.0,
-                      "213": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 10.4230419596,
                     "appliedStats": {
                       "53": 15.72485354,
@@ -681960,6 +681929,35 @@
                       "73": 0.161121568,
                       "210": 5.0,
                       "213": 11.52789388
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 2.0,
+                      "42": 2.4000000000000004
+                    },
+                    "appliedTotal": 4.4,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 19,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 2.0,
+                      "42": 24.0,
+                      "47": 4.0,
+                      "48": 2.0,
+                      "49": 1.0,
+                      "53": 2.0,
+                      "58": 7.0,
+                      "59": 7.0,
+                      "60": 12.0,
+                      "61": 24.0,
+                      "156": 1.0,
+                      "210": 1.0,
+                      "213": 1.0
                     }
                   }
                 ],
@@ -682043,7 +682041,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 0.05,
-                  "averageDraftPosition": 161.88,
+                  "averageDraftPosition": 161.94,
                   "percentChange": -0.13,
                   "percentOwned": 75.56,
                   "percentStarted": 64.37
@@ -684267,7 +684265,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 26.39,
-                  "averageDraftPosition": 33.55,
+                  "averageDraftPosition": 33.45,
                   "percentChange": -0.02,
                   "percentOwned": 98.33,
                   "percentStarted": 22.89
@@ -686591,7 +686589,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 23.39,
-                  "averageDraftPosition": 27.09,
+                  "averageDraftPosition": 27.02,
                   "percentChange": -0.01,
                   "percentOwned": 99.26,
                   "percentStarted": 90.19
@@ -688464,7 +688462,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 7.43,
-                  "averageDraftPosition": 91.43,
+                  "averageDraftPosition": 91.13,
                   "percentChange": -0.03,
                   "percentOwned": 90.0,
                   "percentStarted": 8.22
@@ -689532,10 +689530,10 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 7.96,
-                  "averageDraftPosition": 55.44,
+                  "averageDraftPosition": 55.9,
                   "percentChange": -0.05,
                   "percentOwned": 99.21,
-                  "percentStarted": 93.08
+                  "percentStarted": 93.07
                 },
                 "proTeamId": 25,
                 "rankings": {
@@ -691233,41 +691231,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 3.0,
-                      "42": 5.800000000000001,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 14.8,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 25,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 3.0,
-                      "42": 58.0,
-                      "43": 1.0,
-                      "47": 11.0,
-                      "48": 5.0,
-                      "49": 2.0,
-                      "50": 2.0,
-                      "51": 1.0,
-                      "53": 3.0,
-                      "58": 5.0,
-                      "59": 20.0,
-                      "60": 19.333,
-                      "61": 58.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "183": 1.0,
-                      "210": 1.0,
-                      "213": 2.0
-                    }
-                  },
-                  {
                     "appliedAverage": 13.910113396,
                     "appliedStats": {
                       "53": 22.23070502,
@@ -691311,6 +691274,41 @@
                       "73": 0.145987694,
                       "210": 5.0,
                       "213": 14.26626447
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 3.0,
+                      "42": 5.800000000000001,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 14.8,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 25,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 3.0,
+                      "42": 58.0,
+                      "43": 1.0,
+                      "47": 11.0,
+                      "48": 5.0,
+                      "49": 2.0,
+                      "50": 2.0,
+                      "51": 1.0,
+                      "53": 3.0,
+                      "58": 5.0,
+                      "59": 20.0,
+                      "60": 19.333,
+                      "61": 58.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "183": 1.0,
+                      "210": 1.0,
+                      "213": 2.0
                     }
                   }
                 ],
@@ -691416,9 +691414,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.47,
-                  "averageDraftPosition": 144.95,
+                  "averageDraftPosition": 145.09,
                   "percentChange": -0.13,
-                  "percentOwned": 82.53,
+                  "percentOwned": 82.52,
                   "percentStarted": 45.53
                 },
                 "proTeamId": 30,
@@ -693416,7 +693414,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 168.75,
+                  "averageDraftPosition": 168.76,
                   "percentChange": -0.16,
                   "percentOwned": 40.69,
                   "percentStarted": 2.48
@@ -695341,7 +695339,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 9.01,
-                  "averageDraftPosition": 89.95,
+                  "averageDraftPosition": 89.64,
                   "percentChange": -0.05,
                   "percentOwned": 92.08,
                   "percentStarted": 57.42
@@ -697113,49 +697111,6 @@
                   {
                     "appliedStats": {
                       "53": 2.0,
-                      "24": 5.7,
-                      "42": 2.7
-                    },
-                    "appliedTotal": 10.4,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 5,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "23": 12.0,
-                      "24": 57.0,
-                      "27": 11.0,
-                      "28": 5.0,
-                      "29": 2.0,
-                      "30": 2.0,
-                      "31": 1.0,
-                      "33": 2.0,
-                      "34": 1.0,
-                      "39": 4.75,
-                      "40": 57.0,
-                      "41": 2.0,
-                      "42": 27.0,
-                      "47": 5.0,
-                      "48": 2.0,
-                      "49": 1.0,
-                      "50": 1.0,
-                      "53": 2.0,
-                      "58": 3.0,
-                      "59": 21.0,
-                      "60": 13.5,
-                      "61": 27.0,
-                      "155": 1.0,
-                      "210": 1.0,
-                      "212": 2.0,
-                      "213": 1.0
-                    }
-                  },
-                  {
-                    "appliedStats": {
-                      "53": 2.0,
                       "24": 4.2,
                       "42": 2.4000000000000004
                     },
@@ -697261,6 +697216,49 @@
                       "210": 16.0,
                       "212": 60.69555397,
                       "213": 13.46196059
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 2.0,
+                      "24": 5.7,
+                      "42": 2.7
+                    },
+                    "appliedTotal": 10.4,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 5,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "23": 12.0,
+                      "24": 57.0,
+                      "27": 11.0,
+                      "28": 5.0,
+                      "29": 2.0,
+                      "30": 2.0,
+                      "31": 1.0,
+                      "33": 2.0,
+                      "34": 1.0,
+                      "39": 4.75,
+                      "40": 57.0,
+                      "41": 2.0,
+                      "42": 27.0,
+                      "47": 5.0,
+                      "48": 2.0,
+                      "49": 1.0,
+                      "50": 1.0,
+                      "53": 2.0,
+                      "58": 3.0,
+                      "59": 21.0,
+                      "60": 13.5,
+                      "61": 27.0,
+                      "155": 1.0,
+                      "210": 1.0,
+                      "212": 2.0,
+                      "213": 1.0
                     }
                   },
                   {
@@ -697434,7 +697432,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.94,
-                  "averageDraftPosition": 125.36,
+                  "averageDraftPosition": 125.62,
                   "percentChange": -0.17,
                   "percentOwned": 91.75,
                   "percentStarted": 72.36
@@ -698915,37 +698913,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 4.0,
-                      "42": 6.800000000000001
-                    },
-                    "appliedTotal": 10.8,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 16,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 4.0,
-                      "42": 68.0,
-                      "47": 13.0,
-                      "48": 6.0,
-                      "49": 3.0,
-                      "50": 2.0,
-                      "51": 1.0,
-                      "53": 4.0,
-                      "58": 4.0,
-                      "59": 44.0,
-                      "60": 17.0,
-                      "61": 68.0,
-                      "155": 1.0,
-                      "210": 1.0,
-                      "213": 3.0
-                    }
-                  },
-                  {
                     "appliedAverage": 7.5200000000000005,
                     "appliedStats": {
                       "53": 51.0,
@@ -698984,6 +698951,37 @@
                       "183": 3.0,
                       "210": 15.0,
                       "213": 22.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 4.0,
+                      "42": 6.800000000000001
+                    },
+                    "appliedTotal": 10.8,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 16,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 4.0,
+                      "42": 68.0,
+                      "47": 13.0,
+                      "48": 6.0,
+                      "49": 3.0,
+                      "50": 2.0,
+                      "51": 1.0,
+                      "53": 4.0,
+                      "58": 4.0,
+                      "59": 44.0,
+                      "60": 17.0,
+                      "61": 68.0,
+                      "155": 1.0,
+                      "210": 1.0,
+                      "213": 3.0
                     }
                   },
                   {
@@ -699285,7 +699283,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 1.47,
-                  "averageDraftPosition": 129.98,
+                  "averageDraftPosition": 130.22,
                   "percentChange": -0.14,
                   "percentOwned": 72.49,
                   "percentStarted": 60.16
@@ -701354,80 +701352,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "128": 0.0,
-                      "129": 0.0,
-                      "130": 2.0,
-                      "99": 1.0,
-                      "132": 0.0,
-                      "133": 0.0,
-                      "134": 0.0,
-                      "135": 0.0,
-                      "136": 0.0,
-                      "89": 0.0,
-                      "90": 0.0,
-                      "123": 0.0,
-                      "91": 0.0,
-                      "92": 0.0,
-                      "124": 0.0,
-                      "95": 4.0
-                    },
-                    "appliedTotal": 7.0,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 25,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "89": 0.0,
-                      "90": 0.0,
-                      "91": 0.0,
-                      "92": 0.0,
-                      "95": 2.0,
-                      "99": 1.0,
-                      "100": 2.0,
-                      "107": 31.0,
-                      "108": 31.0,
-                      "109": 62.0,
-                      "110": 20.0,
-                      "111": 12.0,
-                      "112": 3.0,
-                      "113": 10.0,
-                      "114": 108.0,
-                      "115": 7.0,
-                      "116": 10.0,
-                      "117": 4.0,
-                      "120": 23.0,
-                      "121": 0.0,
-                      "122": 1.0,
-                      "123": 0.0,
-                      "124": 0.0,
-                      "127": 287.0,
-                      "128": 0.0,
-                      "129": 0.0,
-                      "130": 1.0,
-                      "131": 0.0,
-                      "132": 0.0,
-                      "133": 0.0,
-                      "134": 0.0,
-                      "135": 0.0,
-                      "136": 0.0,
-                      "155": 1.0,
-                      "187": 23.0,
-                      "188": 0.0,
-                      "189": 0.0,
-                      "190": 0.0,
-                      "191": 0.0,
-                      "192": 0.0,
-                      "193": 1.0,
-                      "194": 0.0,
-                      "195": 0.0,
-                      "210": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 2.1533045775294117,
                     "appliedStats": {
                       "96": 5.395225896,
@@ -701511,6 +701435,80 @@
                       "136": 0.011019836,
                       "137": 306.4587987,
                       "210": 17.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "128": 0.0,
+                      "129": 0.0,
+                      "130": 2.0,
+                      "99": 1.0,
+                      "132": 0.0,
+                      "133": 0.0,
+                      "134": 0.0,
+                      "135": 0.0,
+                      "136": 0.0,
+                      "89": 0.0,
+                      "90": 0.0,
+                      "123": 0.0,
+                      "91": 0.0,
+                      "92": 0.0,
+                      "124": 0.0,
+                      "95": 4.0
+                    },
+                    "appliedTotal": 7.0,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 25,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "89": 0.0,
+                      "90": 0.0,
+                      "91": 0.0,
+                      "92": 0.0,
+                      "95": 2.0,
+                      "99": 1.0,
+                      "100": 2.0,
+                      "107": 31.0,
+                      "108": 31.0,
+                      "109": 62.0,
+                      "110": 20.0,
+                      "111": 12.0,
+                      "112": 3.0,
+                      "113": 10.0,
+                      "114": 108.0,
+                      "115": 7.0,
+                      "116": 10.0,
+                      "117": 4.0,
+                      "120": 23.0,
+                      "121": 0.0,
+                      "122": 1.0,
+                      "123": 0.0,
+                      "124": 0.0,
+                      "127": 287.0,
+                      "128": 0.0,
+                      "129": 0.0,
+                      "130": 1.0,
+                      "131": 0.0,
+                      "132": 0.0,
+                      "133": 0.0,
+                      "134": 0.0,
+                      "135": 0.0,
+                      "136": 0.0,
+                      "155": 1.0,
+                      "187": 23.0,
+                      "188": 0.0,
+                      "189": 0.0,
+                      "190": 0.0,
+                      "191": 0.0,
+                      "192": 0.0,
+                      "193": 1.0,
+                      "194": 0.0,
+                      "195": 0.0,
+                      "210": 1.0
                     }
                   }
                 ],
@@ -701616,10 +701614,10 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 17.08,
-                  "averageDraftPosition": 52.37,
+                  "averageDraftPosition": 52.23,
                   "percentChange": -0.02,
                   "percentOwned": 94.56,
-                  "percentStarted": 57.04
+                  "percentStarted": 57.03
                 },
                 "proTeamId": 12,
                 "rankings": {
@@ -703376,7 +703374,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.76,
-                  "averageDraftPosition": 152.04,
+                  "averageDraftPosition": 152.14,
                   "percentChange": -0.13,
                   "percentOwned": 74.53,
                   "percentStarted": 43.26
@@ -704987,7 +704985,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 35.47,
-                  "averageDraftPosition": 13.98,
+                  "averageDraftPosition": 13.92,
                   "percentChange": -0.01,
                   "percentOwned": 99.27,
                   "percentStarted": 23.8
@@ -706960,7 +706958,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.06,
-                  "averageDraftPosition": 163.72,
+                  "averageDraftPosition": 163.74,
                   "percentChange": -0.09,
                   "percentOwned": 40.54,
                   "percentStarted": 19.98
@@ -709024,7 +709022,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 1.2,
-                  "averageDraftPosition": 96.6,
+                  "averageDraftPosition": 96.48,
                   "percentChange": -0.02,
                   "percentOwned": 85.91,
                   "percentStarted": 64.01
@@ -714777,7 +714775,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 23.57,
-                  "averageDraftPosition": 31.45,
+                  "averageDraftPosition": 31.35,
                   "percentChange": -0.01,
                   "percentOwned": 98.81,
                   "percentStarted": 21.05
@@ -716765,7 +716763,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 29.54,
-                  "averageDraftPosition": 17.06,
+                  "averageDraftPosition": 17.12,
                   "percentChange": 0.0,
                   "percentOwned": 99.87,
                   "percentStarted": 82.81
@@ -718496,7 +718494,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 13.62,
-                  "averageDraftPosition": 65.6,
+                  "averageDraftPosition": 65.37,
                   "percentChange": -0.05,
                   "percentOwned": 94.02,
                   "percentStarted": 17.28
@@ -720143,7 +720141,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 12.66,
-                  "averageDraftPosition": 51.03,
+                  "averageDraftPosition": 50.94,
                   "percentChange": -0.03,
                   "percentOwned": 98.29,
                   "percentStarted": 19.29
@@ -722034,7 +722032,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 1.61,
-                  "averageDraftPosition": 130.76,
+                  "averageDraftPosition": 130.71,
                   "percentChange": -0.02,
                   "percentOwned": 48.2,
                   "percentStarted": 6.11
@@ -723623,8 +723621,8 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 2.99,
-                  "averageDraftPosition": 95.62,
-                  "percentChange": -0.1,
+                  "averageDraftPosition": 95.79,
+                  "percentChange": -0.11,
                   "percentOwned": 93.68,
                   "percentStarted": 66.01
                 },
@@ -725086,37 +725084,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 4.0,
-                      "42": 5.4
-                    },
-                    "appliedTotal": 9.4,
-                    "externalId": "401873095",
-                    "id": "01401873095",
-                    "proTeamId": 25,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 4.0,
-                      "42": 54.0,
-                      "47": 10.0,
-                      "48": 5.0,
-                      "49": 2.0,
-                      "50": 2.0,
-                      "51": 1.0,
-                      "53": 4.0,
-                      "58": 6.0,
-                      "59": 3.0,
-                      "60": 13.5,
-                      "61": 54.0,
-                      "155": 1.0,
-                      "210": 1.0,
-                      "213": 4.0
-                    }
-                  },
-                  {
                     "appliedAverage": 15.039126824799999,
                     "appliedStats": {
                       "53": 22.75646059,
@@ -725160,6 +725127,37 @@
                       "73": 0.163218666,
                       "210": 5.0,
                       "213": 15.71148328
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 4.0,
+                      "42": 5.4
+                    },
+                    "appliedTotal": 9.4,
+                    "externalId": "401873095",
+                    "id": "01401873095",
+                    "proTeamId": 25,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 4.0,
+                      "42": 54.0,
+                      "47": 10.0,
+                      "48": 5.0,
+                      "49": 2.0,
+                      "50": 2.0,
+                      "51": 1.0,
+                      "53": 4.0,
+                      "58": 6.0,
+                      "59": 3.0,
+                      "60": 13.5,
+                      "61": 54.0,
+                      "155": 1.0,
+                      "210": 1.0,
+                      "213": 4.0
                     }
                   }
                 ],
@@ -725264,7 +725262,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.53,
-                  "averageDraftPosition": 144.24,
+                  "averageDraftPosition": 144.38,
                   "percentChange": -0.13,
                   "percentOwned": 74.66,
                   "percentStarted": 21.23
@@ -726931,7 +726929,7 @@
                 "injured": false,
                 "injuryStatus": "ACTIVE",
                 "lastName": "Charbonnet",
-                "lastNewsDate": 1796002886000,
+                "lastNewsDate": 1796705646000,
                 "lastVideoDate": 1795624308000,
                 "outlooks": {
                   "outlooksByWeek": {
@@ -726946,9 +726944,9 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.4,
-                  "averageDraftPosition": 152.43,
+                  "averageDraftPosition": 152.5,
                   "percentChange": -0.11,
-                  "percentOwned": 88.05,
+                  "percentOwned": 88.04,
                   "percentStarted": 70.25
                 },
                 "proTeamId": 26,
@@ -728333,7 +728331,7 @@
                 "lastName": "D/ST",
                 "ownership": {
                   "auctionValueAverage": 2.27,
-                  "averageDraftPosition": 106.88,
+                  "averageDraftPosition": 107.21,
                   "percentChange": -0.15,
                   "percentOwned": 89.87,
                   "percentStarted": 75.25
@@ -730007,77 +730005,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "128": 0.0,
-                      "129": 0.0,
-                      "130": 2.0,
-                      "99": 3.0,
-                      "132": 0.0,
-                      "133": 0.0,
-                      "134": 0.0,
-                      "135": 0.0,
-                      "136": 0.0,
-                      "89": 0.0,
-                      "90": 0.0,
-                      "123": 0.0,
-                      "91": 0.0,
-                      "92": 1.0,
-                      "124": 0.0
-                    },
-                    "appliedTotal": 6.0,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 16,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "89": 0.0,
-                      "90": 0.0,
-                      "91": 0.0,
-                      "92": 1.0,
-                      "99": 3.0,
-                      "100": 6.0,
-                      "107": 23.0,
-                      "108": 30.0,
-                      "109": 53.0,
-                      "110": 17.0,
-                      "111": 10.0,
-                      "112": 1.0,
-                      "113": 3.0,
-                      "114": 68.0,
-                      "116": 6.0,
-                      "117": 2.0,
-                      "120": 17.0,
-                      "121": 0.0,
-                      "122": 0.0,
-                      "123": 0.0,
-                      "124": 0.0,
-                      "127": 285.0,
-                      "128": 0.0,
-                      "129": 0.0,
-                      "130": 1.0,
-                      "131": 0.0,
-                      "132": 0.0,
-                      "133": 0.0,
-                      "134": 0.0,
-                      "135": 0.0,
-                      "136": 0.0,
-                      "155": 1.0,
-                      "187": 17.0,
-                      "188": 0.0,
-                      "189": 0.0,
-                      "190": 0.0,
-                      "191": 1.0,
-                      "192": 0.0,
-                      "193": 0.0,
-                      "194": 0.0,
-                      "195": 0.0,
-                      "210": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 7.705882352941177,
                     "appliedStats": {
                       "96": 24.0,
@@ -730164,6 +730091,77 @@
                       "194": 0.0,
                       "195": 1.0,
                       "210": 17.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "128": 0.0,
+                      "129": 0.0,
+                      "130": 2.0,
+                      "99": 3.0,
+                      "132": 0.0,
+                      "133": 0.0,
+                      "134": 0.0,
+                      "135": 0.0,
+                      "136": 0.0,
+                      "89": 0.0,
+                      "90": 0.0,
+                      "123": 0.0,
+                      "91": 0.0,
+                      "92": 1.0,
+                      "124": 0.0
+                    },
+                    "appliedTotal": 6.0,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 16,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "89": 0.0,
+                      "90": 0.0,
+                      "91": 0.0,
+                      "92": 1.0,
+                      "99": 3.0,
+                      "100": 6.0,
+                      "107": 23.0,
+                      "108": 30.0,
+                      "109": 53.0,
+                      "110": 17.0,
+                      "111": 10.0,
+                      "112": 1.0,
+                      "113": 3.0,
+                      "114": 68.0,
+                      "116": 6.0,
+                      "117": 2.0,
+                      "120": 17.0,
+                      "121": 0.0,
+                      "122": 0.0,
+                      "123": 0.0,
+                      "124": 0.0,
+                      "127": 285.0,
+                      "128": 0.0,
+                      "129": 0.0,
+                      "130": 1.0,
+                      "131": 0.0,
+                      "132": 0.0,
+                      "133": 0.0,
+                      "134": 0.0,
+                      "135": 0.0,
+                      "136": 0.0,
+                      "155": 1.0,
+                      "187": 17.0,
+                      "188": 0.0,
+                      "189": 0.0,
+                      "190": 0.0,
+                      "191": 1.0,
+                      "192": 0.0,
+                      "193": 0.0,
+                      "194": 0.0,
+                      "195": 0.0,
+                      "210": 1.0
                     }
                   },
                   {
@@ -730692,7 +730690,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 4.51,
-                  "averageDraftPosition": 91.5,
+                  "averageDraftPosition": 91.98,
                   "percentChange": -0.11,
                   "percentOwned": 90.68,
                   "percentStarted": 44.63
@@ -732618,7 +732616,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.43,
-                  "averageDraftPosition": 156.34,
+                  "averageDraftPosition": 156.41,
                   "percentChange": -0.14,
                   "percentOwned": 72.07,
                   "percentStarted": 28.68
@@ -734195,42 +734193,6 @@
                   },
                   {
                     "appliedStats": {
-                      "53": 3.0,
-                      "42": 8.4,
-                      "43": 6.0
-                    },
-                    "appliedTotal": 17.4,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 5,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 3.0,
-                      "42": 84.0,
-                      "43": 1.0,
-                      "45": 1.0,
-                      "46": 1.0,
-                      "47": 16.0,
-                      "48": 8.0,
-                      "49": 4.0,
-                      "50": 3.0,
-                      "51": 1.0,
-                      "53": 3.0,
-                      "58": 3.0,
-                      "59": 58.0,
-                      "60": 28.0,
-                      "61": 84.0,
-                      "155": 1.0,
-                      "158": 6.0,
-                      "210": 1.0,
-                      "213": 2.0
-                    }
-                  },
-                  {
-                    "appliedStats": {
                       "53": 5.0,
                       "24": 0.1,
                       "42": 6.2
@@ -734339,6 +734301,42 @@
                       "210": 16.0,
                       "212": 8.246438558,
                       "213": 32.26757376
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 3.0,
+                      "42": 8.4,
+                      "43": 6.0
+                    },
+                    "appliedTotal": 17.4,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 5,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 3.0,
+                      "42": 84.0,
+                      "43": 1.0,
+                      "45": 1.0,
+                      "46": 1.0,
+                      "47": 16.0,
+                      "48": 8.0,
+                      "49": 4.0,
+                      "50": 3.0,
+                      "51": 1.0,
+                      "53": 3.0,
+                      "58": 3.0,
+                      "59": 58.0,
+                      "60": 28.0,
+                      "61": 84.0,
+                      "155": 1.0,
+                      "158": 6.0,
+                      "210": 1.0,
+                      "213": 2.0
                     }
                   },
                   {
@@ -734512,7 +734510,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.2,
-                  "averageDraftPosition": 163.48,
+                  "averageDraftPosition": 163.51,
                   "percentChange": -0.11,
                   "percentOwned": 48.99,
                   "percentStarted": 9.29
@@ -735592,7 +735590,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.09,
-                  "averageDraftPosition": 165.16,
+                  "averageDraftPosition": 165.2,
                   "percentChange": -0.16,
                   "percentOwned": 44.74,
                   "percentStarted": 7.08
@@ -737337,7 +737335,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.04,
-                  "averageDraftPosition": 161.94,
+                  "averageDraftPosition": 161.99,
                   "percentChange": -0.12,
                   "percentOwned": 69.07,
                   "percentStarted": 20.76
@@ -738948,48 +738946,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "19": 2.0,
-                      "3": 10.200000000000001,
-                      "4": 8.0
-                    },
-                    "appliedTotal": 20.2,
-                    "externalId": "401873106",
-                    "id": "01401873106",
-                    "proTeamId": 29,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "0": 38.0,
-                      "1": 23.0,
-                      "2": 15.0,
-                      "3": 255.0,
-                      "4": 2.0,
-                      "5": 51.0,
-                      "6": 25.0,
-                      "7": 12.0,
-                      "8": 10.0,
-                      "9": 5.0,
-                      "10": 2.0,
-                      "11": 4.0,
-                      "12": 2.0,
-                      "13": 3.0,
-                      "14": 1.0,
-                      "19": 1.0,
-                      "21": 60.53,
-                      "22": 255.0,
-                      "64": 3.0,
-                      "156": 1.0,
-                      "158": 12.0,
-                      "175": 1.0,
-                      "176": 1.0,
-                      "210": 1.0,
-                      "211": 15.0
-                    }
-                  },
-                  {
                     "appliedAverage": 13.6275,
                     "appliedStats": {
                       "19": 2.0,
@@ -739061,6 +739017,48 @@
                       "210": 16.0,
                       "211": 152.0,
                       "212": 16.0
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "19": 2.0,
+                      "3": 10.200000000000001,
+                      "4": 8.0
+                    },
+                    "appliedTotal": 20.2,
+                    "externalId": "401873106",
+                    "id": "01401873106",
+                    "proTeamId": 29,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "0": 38.0,
+                      "1": 23.0,
+                      "2": 15.0,
+                      "3": 255.0,
+                      "4": 2.0,
+                      "5": 51.0,
+                      "6": 25.0,
+                      "7": 12.0,
+                      "8": 10.0,
+                      "9": 5.0,
+                      "10": 2.0,
+                      "11": 4.0,
+                      "12": 2.0,
+                      "13": 3.0,
+                      "14": 1.0,
+                      "19": 1.0,
+                      "21": 60.53,
+                      "22": 255.0,
+                      "64": 3.0,
+                      "156": 1.0,
+                      "158": 12.0,
+                      "175": 1.0,
+                      "176": 1.0,
+                      "210": 1.0,
+                      "211": 15.0
                     }
                   },
                   {
@@ -739496,7 +739494,7 @@
                 },
                 "ownership": {
                   "auctionValueAverage": 0.01,
-                  "averageDraftPosition": 168.01,
+                  "averageDraftPosition": 168.03,
                   "percentChange": -0.11,
                   "percentOwned": 41.11,
                   "percentStarted": 26.21
@@ -741118,34 +741116,6 @@
                     }
                   },
                   {
-                    "appliedStats": {
-                      "53": 1.0,
-                      "42": 1.2000000000000002
-                    },
-                    "appliedTotal": 2.2,
-                    "externalId": "401873097",
-                    "id": "01401873097",
-                    "proTeamId": 4,
-                    "scoringPeriodId": 13,
-                    "seasonId": 2026,
-                    "statSourceId": 0,
-                    "statSplitTypeId": 1,
-                    "stats": {
-                      "41": 1.0,
-                      "42": 12.0,
-                      "47": 2.0,
-                      "48": 1.0,
-                      "53": 1.0,
-                      "58": 1.0,
-                      "59": 3.0,
-                      "60": 12.0,
-                      "61": 12.0,
-                      "156": 1.0,
-                      "210": 1.0,
-                      "213": 1.0
-                    }
-                  },
-                  {
                     "appliedAverage": 6.90952598425,
                     "appliedStats": {
                       "53": 44.33701496,
@@ -741189,6 +741159,34 @@
                       "73": 0.244924163,
                       "210": 16.0,
                       "213": 22.01791848
+                    }
+                  },
+                  {
+                    "appliedStats": {
+                      "53": 1.0,
+                      "42": 1.2000000000000002
+                    },
+                    "appliedTotal": 2.2,
+                    "externalId": "401873097",
+                    "id": "01401873097",
+                    "proTeamId": 4,
+                    "scoringPeriodId": 13,
+                    "seasonId": 2026,
+                    "statSourceId": 0,
+                    "statSplitTypeId": 1,
+                    "stats": {
+                      "41": 1.0,
+                      "42": 12.0,
+                      "47": 2.0,
+                      "48": 1.0,
+                      "53": 1.0,
+                      "58": 1.0,
+                      "59": 3.0,
+                      "60": 12.0,
+                      "61": 12.0,
+                      "156": 1.0,
+                      "210": 1.0,
+                      "213": 1.0
                     }
                   },
                   {
