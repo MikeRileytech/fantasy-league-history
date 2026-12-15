@@ -195,6 +195,15 @@ four tabs:
 - **Head-to-Head** — every manager's all-time record vs. every other manager
 - **Draft History** — all draft picks, filterable by season, searchable by
   player or manager
+- **🏆 Playoff Predictions** — a playoff preview written after the 2026
+  regular season ended: the bracket with a pick for every game, each team's
+  title odds from 200,000 simulated brackets, Round 1 previews, a matchup
+  map of every projected starter against the defense he faces in Weeks
+  15–17, and five bold predictions. Players are rated on points a game with
+  Weeks 8–14 counted three times as heavily as Weeks 1–7, adjusted for the
+  points each NFL defense allows to the position, and blended with ESPN's
+  weekly projections. A finished page in `articles/`, like Week 14, with a
+  WhatsApp share link (`?tab=playoffs`).
 - **🏁 Week 14** — every finish each team can still reach going into the
   2026 regular season's last week, and what it takes: every seed's chance
   if the team wins and if it loses, the points margins that break record
