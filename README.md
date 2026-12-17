@@ -202,8 +202,10 @@ four tabs:
   position compared with what the same offenses score elsewhere, and each
   projection blends a form-and-volume model with ESPN's. Also a big board,
   team totals, the Week 15 matchups slot by slot, and the defenses that
-  matter most. A finished page in `articles/`, with a WhatsApp share link
-  (`?tab=top48`).
+  matter most. Show and Sort buttons above the board and the list narrow
+  either one to a single team's starters or group them by lineup (plain
+  HTML and CSS, no scripts). A finished page in `articles/`, with a
+  WhatsApp share link (`?tab=top48`).
 - **🏆 Playoff Predictions** — a playoff preview written after the 2026
   regular season ended: the bracket with a pick for every game, each team's
   title odds from 200,000 simulated brackets, Round 1 previews, a matchup
