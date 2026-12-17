@@ -444,9 +444,10 @@ seasons = sorted(teams["season"].unique())
 st.caption(f"{seasons[0]}–{seasons[-1]} · {teams['manager'].nunique()} managers")
 
 # A link can open the app on a particular tab: ?tab=bye opens The Bye
-# Effect, ?tab=playoffs the Playoff Predictions article, ?tab=week14 the
-# Week 14 article and ?tab=deadline the Deadline Grades article (the links
-# their share bars hand out). Anything else opens Live.
+# Effect, ?tab=top48 the Top 48 Players article, ?tab=playoffs the Playoff
+# Predictions article, ?tab=week14 the Week 14 article and ?tab=deadline
+# the Deadline Grades article (the links their share bars hand out).
+# Anything else opens Live.
 TAB_LINKS = {bye_report.TAB_SLUG: bye_report.TAB_LABEL,
              **{slug: a["tab"] for slug, a in articles.ARTICLES.items()}}
 
@@ -463,8 +464,8 @@ def public_app_url():
     return app_url or st.context.url
 
 
-tab_live, tab_playoffs, tab_week14, tab_news, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_bye, tab_rules, tab_ask, tab_settings = st.tabs(
-    ["🔴 Live", articles.ARTICLES["playoffs"]["tab"], articles.ARTICLES["week14"]["tab"], articles.ARTICLES["deadline"]["tab"], "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", bye_report.TAB_LABEL, "2026 Proposed Rule Changes", "Ask the League", "Settings"],
+tab_live, tab_top48, tab_playoffs, tab_week14, tab_news, tab_power, tab_sim, tab_trades, tab_matrix, tab_alltime, tab_trophies, tab_seasons, tab_h2h, tab_tx, tab_draft, tab_charts, tab_bye, tab_rules, tab_ask, tab_settings = st.tabs(
+    ["🔴 Live", articles.ARTICLES["top48"]["tab"], articles.ARTICLES["playoffs"]["tab"], articles.ARTICLES["week14"]["tab"], articles.ARTICLES["deadline"]["tab"], "⚡ Power Rankings", "🎲 Rest of Season Simulation", "🤝 Trade Tool", f"📅 {seasons[-1]} Schedule Matrix", "All-Time Standings", "Trophies", "Season Browser", "Head-to-Head", "Transactions", "Draft History", "Charts", bye_report.TAB_LABEL, "2026 Proposed Rule Changes", "Ask the League", "Settings"],
     default=TAB_LINKS.get(st.query_params.get("tab", "")),
 )
 
@@ -575,6 +576,14 @@ with tab_live:
                     "points_against": st.column_config.NumberColumn("PA", format="%.1f"),
                 },
             )
+
+with tab_top48:
+    # Contained, so a surprise in the article can't stop the tabs after
+    # this one from loading.
+    try:
+        articles.render(st, "top48", app_url=public_app_url())
+    except Exception as exc:
+        st.error(f"The Top 48 Players article couldn't load: {exc}")
 
 with tab_playoffs:
     # Contained, so a surprise in the article can't stop the tabs after

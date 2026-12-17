@@ -1,11 +1,11 @@
 """
-League articles: the "Playoff Predictions", "Week 14" and "Deadline Grades"
-tabs.
+League articles: the "Top 48 Players", "Playoff Predictions", "Week 14"
+and "Deadline Grades" tabs.
 
 Each article is a finished, self-contained HTML page kept in articles/ (the
-2026 playoff predictions, the trade-deadline report card and the Week 14
-finishing scenarios were written outside the app, from ESPN's data and
-simulations). The app shows it inline with st.html, which doesn't put
+2026 playoff predictions, the trade-deadline report card, the Week 14
+finishing scenarios and the ranking of the 48 playoff starters were written
+outside the app, from ESPN's data and simulations). The app shows it inline with st.html, which doesn't put
 content in an iframe, so the page's own stylesheet would otherwise restyle
 the whole app.
 scoped_article() rewrites every CSS rule to apply only inside one wrapper
@@ -29,6 +29,12 @@ DEPLOYED_URL = "https://fantasy-league-history-c4itnxxk3ir5oeu4jdti37.streamlit.
 SCOPE = "drc"
 
 ARTICLES = {
+    "top48": {
+        "tab": "📋 Top 48 Players",
+        "title": "Ranking the remaining 48 position players in the league",
+        "file": "2026-top-48.html",
+        "scope": "t48",
+    },
     "playoffs": {
         "tab": "🏆 Playoff Predictions",
         "title": "2026 playoff predictions: the Cheezers are the pick, and nobody wants the 6 seed",
