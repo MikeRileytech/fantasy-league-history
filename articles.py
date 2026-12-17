@@ -12,6 +12,10 @@ scoped_article() rewrites every CSS rule to apply only inside one wrapper
 element (.drc for the deadline article; each article names its own scope,
 since every tab's article is on the page at once), and prefixes the page's
 ids and in-page links so they can't collide with the app's or each other's.
+Radio-button names aren't rewritten, so a page with controls (the Top 48's
+Show and Sort buttons) prefixes its own (t48-...); those controls work
+through :root:has(...) rules, which the rewrite turns into the wrapper's
+:has(...).
 
 A share link opens the app straight on the article's tab: ?tab=<key>,
 which app.py's TAB_LINKS maps to the tab, as it does for The Bye Effect.
