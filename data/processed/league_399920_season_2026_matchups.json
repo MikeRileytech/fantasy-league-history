@@ -175,6 +175,18 @@
     "team_name": "The  Commish",
     "opponent_espn_team_id": 1,
     "opponent_team_name": "The  Commish",
+    "team_score": 77.58,
+    "opponent_score": 77.58,
+    "outcome": "U"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 1,
+    "team_name": "The  Commish",
+    "opponent_espn_team_id": 1,
+    "opponent_team_name": "The  Commish",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
@@ -350,6 +362,18 @@
   {
     "season": 2026,
     "week": 15,
+    "is_playoff_week": true,
+    "espn_team_id": 2,
+    "team_name": "Brown and Down",
+    "opponent_espn_team_id": 2,
+    "opponent_team_name": "Brown and Down",
+    "team_score": 120.76,
+    "opponent_score": 120.76,
+    "outcome": "U"
+  },
+  {
+    "season": 2026,
+    "week": 16,
     "is_playoff_week": true,
     "espn_team_id": 2,
     "team_name": "Brown and Down",
@@ -535,6 +559,18 @@
     "team_name": "In My Swift Era",
     "opponent_espn_team_id": 8,
     "opponent_team_name": "It's Always Sunny in Baltimore",
+    "team_score": 121.0,
+    "opponent_score": 98.58,
+    "outcome": "W"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 3,
+    "team_name": "In My Swift Era",
+    "opponent_espn_team_id": 13,
+    "opponent_team_name": "The New York Cheezers",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
@@ -710,6 +746,18 @@
   {
     "season": 2026,
     "week": 15,
+    "is_playoff_week": true,
+    "espn_team_id": 4,
+    "team_name": "I'm Ryan Keyser ",
+    "opponent_espn_team_id": 4,
+    "opponent_team_name": "I'm Ryan Keyser ",
+    "team_score": 114.7,
+    "opponent_score": 114.7,
+    "outcome": "U"
+  },
+  {
+    "season": 2026,
+    "week": 16,
     "is_playoff_week": true,
     "espn_team_id": 4,
     "team_name": "I'm Ryan Keyser ",
@@ -895,6 +943,18 @@
     "team_name": "Frozen",
     "opponent_espn_team_id": 5,
     "opponent_team_name": "Frozen",
+    "team_score": 157.66,
+    "opponent_score": 157.66,
+    "outcome": "U"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 5,
+    "team_name": "Frozen",
+    "opponent_espn_team_id": 5,
+    "opponent_team_name": "Frozen",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
@@ -1070,6 +1130,18 @@
   {
     "season": 2026,
     "week": 15,
+    "is_playoff_week": true,
+    "espn_team_id": 6,
+    "team_name": "Keep Doubting (again)",
+    "opponent_espn_team_id": 6,
+    "opponent_team_name": "Keep Doubting (again)",
+    "team_score": 105.3,
+    "opponent_score": 105.3,
+    "outcome": "U"
+  },
+  {
+    "season": 2026,
+    "week": 16,
     "is_playoff_week": true,
     "espn_team_id": 6,
     "team_name": "Keep Doubting (again)",
@@ -1255,6 +1327,18 @@
     "team_name": "Son of a Commish ",
     "opponent_espn_team_id": 7,
     "opponent_team_name": "Son of a Commish ",
+    "team_score": 100.12,
+    "opponent_score": 100.12,
+    "outcome": "U"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 7,
+    "team_name": "Son of a Commish ",
+    "opponent_espn_team_id": 7,
+    "opponent_team_name": "Son of a Commish ",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
@@ -1435,6 +1519,18 @@
     "team_name": "It's Always Sunny in Baltimore",
     "opponent_espn_team_id": 3,
     "opponent_team_name": "In My Swift Era",
+    "team_score": 98.58,
+    "opponent_score": 121.0,
+    "outcome": "L"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 8,
+    "team_name": "It's Always Sunny in Baltimore",
+    "opponent_espn_team_id": 14,
+    "opponent_team_name": "Too Kittle, Too Late",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
@@ -1615,6 +1711,18 @@
     "team_name": "Riley",
     "opponent_espn_team_id": 14,
     "opponent_team_name": "Too Kittle, Too Late",
+    "team_score": 141.94,
+    "opponent_score": 74.46,
+    "outcome": "W"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 10,
+    "team_name": "Riley",
+    "opponent_espn_team_id": 15,
+    "opponent_team_name": "Kenneth Walker, Texas Ranger",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
@@ -1795,6 +1903,18 @@
     "team_name": "The New York Cheezers",
     "opponent_espn_team_id": 13,
     "opponent_team_name": "The New York Cheezers",
+    "team_score": 152.34,
+    "opponent_score": 152.34,
+    "outcome": "U"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 13,
+    "team_name": "The New York Cheezers",
+    "opponent_espn_team_id": 3,
+    "opponent_team_name": "In My Swift Era",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
@@ -1975,6 +2095,18 @@
     "team_name": "Too Kittle, Too Late",
     "opponent_espn_team_id": 10,
     "opponent_team_name": "Riley",
+    "team_score": 74.46,
+    "opponent_score": 141.94,
+    "outcome": "L"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 14,
+    "team_name": "Too Kittle, Too Late",
+    "opponent_espn_team_id": 8,
+    "opponent_team_name": "It's Always Sunny in Baltimore",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
@@ -2155,6 +2287,18 @@
     "team_name": "Kenneth Walker, Texas Ranger",
     "opponent_espn_team_id": 15,
     "opponent_team_name": "Kenneth Walker, Texas Ranger",
+    "team_score": 109.2,
+    "opponent_score": 109.2,
+    "outcome": "U"
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "is_playoff_week": true,
+    "espn_team_id": 15,
+    "team_name": "Kenneth Walker, Texas Ranger",
+    "opponent_espn_team_id": 10,
+    "opponent_team_name": "Riley",
     "team_score": 0.0,
     "opponent_score": 0.0,
     "outcome": "U"
