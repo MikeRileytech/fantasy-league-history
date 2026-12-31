@@ -108,6 +108,7 @@ class ShareTests(unittest.TestCase):
         self.assertEqual(articles.tab_for("deadline"), articles.ARTICLES["deadline"]["tab"])
         self.assertEqual(articles.tab_for("playoffs"), articles.ARTICLES["playoffs"]["tab"])
         self.assertEqual(articles.tab_for("top48"), articles.ARTICLES["top48"]["tab"])
+        self.assertEqual(articles.tab_for("final"), articles.ARTICLES["final"]["tab"])
         self.assertIsNone(articles.tab_for("nope"))
         self.assertIsNone(articles.tab_for(None))
 
