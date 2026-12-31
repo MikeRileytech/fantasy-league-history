@@ -201,10 +201,11 @@ four tabs:
   player's targets go (deep, intermediate, short; left, middle, right)
   against what that week's defense gives up there, a table does the same for
   the running backs against the run and the pass, and every player gets a
-  write-up. The win chance comes from 400,000 simulations built on ESPN's
-  projections and how far off they've been this season. It's a snapshot from
-  the Wednesday before Week 17. A finished page in `articles/`, with a
-  WhatsApp share link (`?tab=final`).
+  write-up. All 10 bench players get the same treatment, since lineups don't
+  lock until kickoff. The win chance comes from 400,000 simulations built on
+  ESPN's projections and how far off they've been this season. It's a
+  snapshot from the Wednesday before Week 17. A finished page in
+  `articles/`, with a WhatsApp share link (`?tab=final`).
 - **📋 Top 48 Players** — the eight starters on each of the six 2026
   playoff teams, all 48 ranked by projected points over Weeks 15–17, with a
   write-up for every player. The schedule is weighted heavily: every game
