@@ -195,6 +195,16 @@ four tabs:
 - **Head-to-Head** — every manager's all-time record vs. every other manager
 - **Draft History** — all draft picks, filterable by season, searchable by
   player or manager
+- **👑 Championship** — a breakdown of the 2026 final, Riley against the New
+  York Cheezers: all 18 starters slot by slot, who's hot and who's cooling
+  off, and every matchup graded and ranked. A throw map sets where each
+  player's targets go (deep, intermediate, short; left, middle, right)
+  against what that week's defense gives up there, a table does the same for
+  the running backs against the run and the pass, and every player gets a
+  write-up. The win chance comes from 400,000 simulations built on ESPN's
+  projections and how far off they've been this season. It's a snapshot from
+  the Wednesday before Week 17. A finished page in `articles/`, with a
+  WhatsApp share link (`?tab=final`).
 - **📋 Top 48 Players** — the eight starters on each of the six 2026
   playoff teams, all 48 ranked by projected points over Weeks 15–17, with a
   write-up for every player. The schedule is weighted heavily: every game
